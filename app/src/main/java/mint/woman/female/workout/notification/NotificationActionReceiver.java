@@ -72,7 +72,7 @@ public class NotificationActionReceiver extends BroadcastReceiver {
             );
             PendingResult pendingResult = goAsync();
             AppNotificationHelper.showStyledAsync(appContext, content,
-                    intent.getStringExtra(EXTRA_CHANNEL), intent.getIntExtra(EXTRA_ID, 0), pendingResult::finish);
+                    intent.getStringExtra(EXTRA_CHANNEL), intent.getIntExtra(EXTRA_ID, 0), () -> { try { pendingResult.finish(); } catch (IllegalStateException ignored) { /* broadcast đã bị hệ thống kết thúc (quá hạn) */ } });
         }
     }
 

@@ -34,7 +34,7 @@ public class NotificationReceiver extends BroadcastReceiver {
         AppNotificationHelper.trackNotificationSent(context, "reminder");
         // Dựng thông báo (ảnh, DB) ở thread nền.
         PendingResult pendingResult = goAsync();
-        AppNotificationHelper.showNotificationAsync(context, content, pendingResult::finish);
+        AppNotificationHelper.showNotificationAsync(context, content, () -> { try { pendingResult.finish(); } catch (IllegalStateException ignored) { /* broadcast đã bị hệ thống kết thúc (quá hạn) */ } });
 
     }
 }

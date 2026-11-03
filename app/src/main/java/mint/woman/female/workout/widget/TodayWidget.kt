@@ -78,7 +78,7 @@ object TodayWidget {
         val manager = AppWidgetManager.getInstance(context)
         val ids = manager.getAppWidgetIds(ComponentName(context, TodayWidgetProvider::class.java))
         if (ids.isEmpty()) {
-            pending?.finish()
+            try { pending?.finish() } catch (ignored: IllegalStateException) { /* broadcast đã bị hệ thống kết thúc (quá hạn) */ }
             return
         }
         // Đọc lịch sử (Room) và gợi ý bài: phải chạy ngoài main thread.
@@ -88,7 +88,7 @@ object TodayWidget {
             } catch (e: Exception) {
                 Log.w(TAG, "update failed", e)
             } finally {
-                pending?.finish()
+                try { pending?.finish() } catch (ignored: IllegalStateException) { /* broadcast đã bị hệ thống kết thúc (quá hạn) */ }
             }
         }
     }

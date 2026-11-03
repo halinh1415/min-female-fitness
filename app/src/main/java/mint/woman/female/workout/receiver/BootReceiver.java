@@ -36,7 +36,7 @@ public class BootReceiver extends BroadcastReceiver {
                     OneTimeWorkRequest oneTimeWorkRequest = new OneTimeWorkRequest.Builder(ReminderSetWorker.class).build();
                     WorkManager.getInstance(appContext).enqueue(oneTimeWorkRequest);
                 } finally {
-                    pendingResult.finish();
+                    try { pendingResult.finish(); } catch (IllegalStateException ignored) { /* broadcast đã bị hệ thống kết thúc (quá hạn) */ }
                 }
             });
 

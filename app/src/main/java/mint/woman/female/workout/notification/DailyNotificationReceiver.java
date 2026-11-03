@@ -28,7 +28,7 @@ public class DailyNotificationReceiver extends BroadcastReceiver {
 
         // Dựng thông báo (ảnh, DB) ở thread nền.
         PendingResult pendingResult = goAsync();
-        AppNotificationHelper.showNotificationAsync(context, content, pendingResult::finish);
+        AppNotificationHelper.showNotificationAsync(context, content, () -> { try { pendingResult.finish(); } catch (IllegalStateException ignored) { /* broadcast đã bị hệ thống kết thúc (quá hạn) */ } });
     }
 
     private NotificationContent buildContent(Context context, PracticeStats stats) {

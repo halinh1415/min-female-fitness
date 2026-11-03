@@ -242,7 +242,7 @@ public class AlarmReceiver extends BroadcastReceiver {
                 if (wl != null && wl.isHeld()) {
                     wl.release();
                 }
-                pendingResult.finish();
+                try { pendingResult.finish(); } catch (IllegalStateException ignored) { /* broadcast đã bị hệ thống kết thúc (quá hạn) */ }
             }
         });
     }
