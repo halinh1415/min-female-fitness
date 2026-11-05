@@ -2,6 +2,11 @@
 
 > Mới nhất ở trên.
 
+## 2026-11-05 — Ký release + xuất AAB ra app/release, NDK r30
+- app/build.gradle: signingConfigs.release đọc RELEASE_STORE_FILE / RELEASE_STORE_PASSWORD / RELEASE_KEY_ALIAS / RELEASE_KEY_PASSWORD từ local.properties (keystore D:/keystore/minphong.jks, alias phong). Thiếu mật khẩu → build release không ký, có WARNING.
+- Task copyReleaseBundle (finalizedBy bundleRelease): copy AAB ra `app/release/female-fitness-<versionName>-<versionCode>.aab` (thư mục đã gitignore). Build: `gradlew bundleRelease`.
+- NDK 27.0.12077973 trên máy bị cài dở (thư mục rỗng, lỗi CXX1101) → cài NDK r30 vào `Sdk/ndk/30.0.16248370`, thêm `ndkVersion "30.0.16248370"`.
+
 ## 2026-10-30 — Nút thêm widget ra màn hình chính
 - TodayWidget: isAdded / canPin / requestPin (AppWidgetManager.requestPinAppWidget, Android 8+).
 - Cài đặt → mục "Widget màn hình chính" (ADD_WIDGET, ic_pref_widget) dưới Lời nhắc; launcher không hỗ trợ ghim thì Toast hướng dẫn thêm tay (widget_add_manual).

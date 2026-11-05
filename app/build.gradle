@@ -6,6 +6,15 @@ plugins {
     id 'org.jetbrains.kotlin.android'
     id 'org.jetbrains.kotlin.plugin.compose'
 }
+
+def localProps = new Properties()
+def localPropsFile = rootProject.file('local.properties')
+if (localPropsFile.exists()) {
+    localPropsFile.withInputStream { localProps.load(it) }
+}
+def hasReleaseSigning = ['RELEASE_STORE_FILE', 'RELEASE_STORE_PASSWORD', 'RELEASE_KEY_ALIAS', 'RELEASE_KEY_PASSWORD']
+        .every { localProps[it] }
+
 android {
     // Unit test dựng danh sách màn onboarding qua Resources giả (OnboardingStepFactoryTest): stub android.jar trả giá trị mặc định.
     testOptions {
@@ -13,6 +22,7 @@ android {
     }
     namespace 'mint.woman.female.workout'
     compileSdk 36
+    ndkVersion "30.0.16248370"
 
     defaultConfig {
         applicationId "mint.woman.female.workout"
@@ -23,8 +33,29 @@ android {
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Ký release: thông tin keystore đọc từ local.properties (không commit).
+    //   RELEASE_STORE_FILE=D:/keystore/minphong.jks
+    //   RELEASE_STORE_PASSWORD=...
+    //   RELEASE_KEY_ALIAS=phong
+    //   RELEASE_KEY_PASSWORD=...
+    signingConfigs {
+        release {
+            if (hasReleaseSigning) {
+                storeFile file(localProps['RELEASE_STORE_FILE'])
+                storePassword localProps['RELEASE_STORE_PASSWORD']
+                keyAlias localProps['RELEASE_KEY_ALIAS']
+                keyPassword localProps['RELEASE_KEY_PASSWORD']
+            }
+        }
+    }
+
     buildTypes {
         release {
+            if (hasReleaseSigning) {
+                signingConfig signingConfigs.release
+            } else {
+                logger.warn("WARNING: thiếu RELEASE_* trong local.properties -> bản release KHÔNG được ký")
+            }
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
@@ -48,6 +79,23 @@ android {
         jvmTarget = '1.8'
     }
 
+}
+
+// Sau bundleRelease: copy AAB ra app/release/ cho dễ tìm, đặt tên theo version.
+def copyReleaseBundle = tasks.register('copyReleaseBundle', Copy) {
+    def vName = android.defaultConfig.versionName
+    def vCode = android.defaultConfig.versionCode
+    from(layout.buildDirectory.dir('outputs/bundle/release')) {
+        include '*.aab'
+    }
+    into(layout.projectDirectory.dir('release'))
+    rename { "female-fitness-${vName}-${vCode}.aab" }
+    doLast {
+        println "AAB: ${layout.projectDirectory.dir('release').asFile}\\female-fitness-${vName}-${vCode}.aab"
+    }
+}
+tasks.matching { it.name == 'bundleRelease' }.configureEach {
+    finalizedBy copyReleaseBundle
 }
 
 dependencies {
