@@ -590,3 +590,15 @@
 - Thẻ "Tuần x xong" hỏi thêm Vẫn đau / Đỡ nhiều / Khỏi rồi khi plan đang tránh chấn thương (strings_injury.xml).
 - Preview: SafetyStrip (✓/⚠ gối, lưng dưới, nhảy, cổ tay theo ExerciseTags; cảnh báo chấn thương đang tránh + nút đổi sang bài an toàn cùng nhóm, ít nhãn tải nhất; chỉ áp cho lần tập này như nút Thay thế). Bài chưa gắn nhãn thì không khẳng định ✓. strings_safety.xml.
 - Hạn chế: ExerciseTags chỉ có ~200 bài gốc; bài Discover mới chưa gắn nhãn.
+
+## 2026-10-31 — Nhãn chấn thương tự động cho thư viện động tác
+- tools/injury_tags.py: luật theo tên + mô tả (gối / lưng dưới / tay-vai / cổ tay / bật nhảy), kiểm trên nhãn gắn tay ~90–100% khớp. Sinh activity/ui/plan/InjuryTagsAuto.kt cho các bài chưa gắn tay (bài Discover); ExerciseTags gộp vào (`val KNEE = InjuryTagsAuto.KNEE + setOf(...)`). SafetyStrip coi mọi bài trong InjuryTagsAuto.TAGGED là đã xét (được hiện ✓).
+- Home/Lose Weight Nam dùng home_data (354 bài); Women/Lose Weight Nữ/Min dùng woman_data của WomenWorkout (502 bài, Min cùng id). Chạy lại sau khi thêm bài mới.
+
+## 2026-10-31 — Ẩn dải nhãn an toàn khi chưa chọn chấn thương
+- SafetyStrip: `injuries` rỗng thì không hiện dải (kể cả nhãn ✓), vì app cường độ cao gần như buổi nào cũng toàn nhãn cam. Đã chọn chấn thương thì giữ cảnh báo, nút đổi bài và các nhãn như cũ. Áp dụng cho Home, Lose Weight Nam, WomenWorkout, Lose Weight Nữ, Min; Tai Chi giữ nguyên. Build OK cả 5, chỉ test trên máy bản Home (S8+).
+- ExerciseTags.KNEE gồm cả JUMP: người tránh gối được đổi bài bật nhảy, và kế hoạch mới sinh cũng không xếp bài bật nhảy cho họ. Test Home trên S8+ với chấn thương gối: sau khi đổi hiện "Nhẹ cho gối" và "Không nhảy".
+
+## 2026-11-10 — Nâng version 1.1.39 (139) và push
+- app/build.gradle: versionCode 139, versionName 1.1.39. Bản này gồm luôn các thay đổi chưa commit từ 31/10: nhãn chấn thương tự động (InjuryTagsAuto.kt, tools/injury_tags.py) và ẩn dải nhãn an toàn khi chưa chọn chấn thương.
+- assembleDebug OK. Test trên S8+: mở app vào Home bình thường, không crash, version hiển thị 1.1.39.

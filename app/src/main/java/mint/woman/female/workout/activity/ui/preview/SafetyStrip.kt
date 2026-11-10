@@ -23,6 +23,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import mint.woman.female.workout.R
 import mint.woman.female.workout.activity.ui.plan.ExerciseTags
+import mint.woman.female.workout.activity.ui.plan.InjuryTagsAuto
 import mint.woman.female.workout.activity.ui.plan.PersonalPlanStore
 import mint.woman.female.workout.activity.ui.plan.PlanInjury
 import mint.woman.female.workout.model.PlanObject
@@ -40,7 +41,7 @@ object SafetyStrip {
     private val KNOWN: Set<Int> by lazy {
         ExerciseTags.FOCUS.values.flatten().toSet() + ExerciseTags.CARDIO + ExerciseTags.WARM_UP + ExerciseTags.COOL_DOWN +
             ExerciseTags.JUMP + ExerciseTags.KNEE + ExerciseTags.BACK + ExerciseTags.ARM_SHOULDER + ExerciseTags.WRIST +
-            ExerciseTags.PAIRS.keys
+            ExerciseTags.PAIRS.keys + InjuryTagsAuto.TAGGED
     }
 
     /** Chấn thương đang tránh: theo plan cá nhân, chưa có plan thì theo câu hỏi đau khớp ở onboarding. */
@@ -57,6 +58,8 @@ object SafetyStrip {
     private fun model(context: Context, actions: List<PlanObject.ActionObject>): Model? {
         val ids = actions.map { it.actionId }
         val injuries = injuries(context)
+        // App cường độ cao: dải nhãn chỉ dành cho người đã chọn vùng chấn thương cần tránh.
+        if (injuries.isEmpty()) return null
         val allKnown = ids.isNotEmpty() && ids.all { it in KNOWN }
         val notes = ArrayList<Note>()
         fun area(set: Set<Int>, ok: Int?, warn: Int) {

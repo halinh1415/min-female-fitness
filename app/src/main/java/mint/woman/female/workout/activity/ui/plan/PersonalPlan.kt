@@ -57,19 +57,19 @@ data class PlanAction(val actionId: Int, val time: Int, val unit: String, val re
  */
 internal object ExerciseTags {
     /** Bài có bật nhảy / chạy tại chỗ (va chạm mạnh). */
-    val JUMP = setOf(15, 26, 33, 37, 38, 40, 87, 140, 275)
+    val JUMP = InjuryTagsAuto.JUMP + setOf(15, 26, 33, 37, 38, 40, 87, 140, 275)
 
     /** Bài dồn lực lên đầu gối (squat, lunge, quỳ gối...). */
-    val KNEE = setOf(21, 22, 24, 26, 27, 31, 32, 33, 36, 37, 38, 40, 55, 88, 199, 200, 223, 282)
+    val KNEE = JUMP + InjuryTagsAuto.KNEE + setOf(21, 22, 24, 26, 27, 31, 32, 33, 36, 37, 38, 40, 55, 88, 199, 200, 223, 282)
 
     /** Bài gây áp lực thắt lưng (nâng chân nằm ngửa, gập/ưỡn sâu...). */
-    val BACK = setOf(1, 7, 26, 120, 125, 149, 168, 198, 228, 229, 237, 282)
+    val BACK = InjuryTagsAuto.BACK + setOf(1, 7, 26, 120, 125, 149, 168, 198, 228, 229, 237, 282)
 
     /** Bài chống tay / dồn lực lên tay-vai. */
-    val ARM_SHOULDER = setOf(3, 12, 17, 18, 26, 34, 62, 65, 120, 164, 170, 243, 264, 282)
+    val ARM_SHOULDER = InjuryTagsAuto.ARM_SHOULDER + setOf(3, 12, 17, 18, 26, 34, 62, 65, 120, 164, 170, 243, 264, 282)
 
     /** Bài chống tay lên sàn (cổ tay chịu lực). */
-    val WRIST = setOf(3, 10, 12, 17, 18, 26, 34, 47, 49, 50, 51, 91, 92, 120, 141, 164, 243, 282)
+    val WRIST = InjuryTagsAuto.WRIST + setOf(3, 10, 12, 17, 18, 26, 34, 47, 49, 50, 51, 91, 92, 120, 141, 164, 243, 282)
 
     fun blockedBy(injury: PlanInjury): Set<Int> = when (injury) {
         PlanInjury.BACK -> BACK
