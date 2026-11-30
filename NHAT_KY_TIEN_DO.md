@@ -2,6 +2,11 @@
 
 > Mới nhất ở trên.
 
+## 2026-11-30 — 1.1.40: native_language mặc định true (như Home Workout)
+- `remote_config_defaults.xml`: native_language false → true. Sửa chú thích tương ứng trong `SplashActivity`.
+- Bật/tắt vẫn qua Firebase Remote Config. Test S8+ (xoá dữ liệu): vẫn vào thẳng onboarding, vì trên Firebase của Min đang đặt false, giá trị Firebase đè giá trị mặc định. Cần đổi trên console. Chờ chủ app chọn tự đổi hay để Claude đổi.
+- Gửi chủ app APK xem thử: assembleRelease tạm bỏ assets/i/v (video, 30 MB; đã trả lại 146 file), ký bằng debug key, 32 MB, mở không crash. Bản debug 90 MB do dex chưa nén.
+
 ## 2026-11-05 — Ký release + xuất AAB ra app/release, NDK r30
 - app/build.gradle: signingConfigs.release đọc RELEASE_STORE_FILE / RELEASE_STORE_PASSWORD / RELEASE_KEY_ALIAS / RELEASE_KEY_PASSWORD từ local.properties (keystore D:/keystore/minphong.jks, alias phong). Thiếu mật khẩu → build release không ký, có WARNING.
 - Task copyReleaseBundle (finalizedBy bundleRelease): copy AAB ra `app/release/female-fitness-<versionName>-<versionCode>.aab` (thư mục đã gitignore). Build: `gradlew bundleRelease`.

@@ -469,7 +469,7 @@ public class SplashActivity extends AppCompatActivity implements EdgeToEdgeHelpe
         handlerChecker.removeCallbacksAndMessages(null);
         hideDialog();
         if (myPreference.isFirstOpen()) {
-            // Remote Config native_language (mặc định false, như Home Workout): false thì bỏ qua màn chọn ngôn ngữ,
+            // Remote Config native_language (mặc định true, như Home Workout): false thì bỏ qua màn chọn ngôn ngữ,
             // vào thẳng onboarding (app dùng ngôn ngữ máy); true thì hiện màn ngôn ngữ như trước.
             if (showLanguageScreen()) {
                 startActivity(new Intent(SplashActivity.this, LanguageActivity.class));
