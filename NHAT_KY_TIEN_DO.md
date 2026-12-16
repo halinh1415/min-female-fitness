@@ -607,3 +607,7 @@
 ## 2026-11-10 — Nâng version 1.1.39 (139) và push
 - app/build.gradle: versionCode 139, versionName 1.1.39. Bản này gồm luôn các thay đổi chưa commit từ 31/10: nhãn chấn thương tự động (InjuryTagsAuto.kt, tools/injury_tags.py) và ẩn dải nhãn an toàn khi chưa chọn chấn thương.
 - assembleDebug OK. Test trên S8+: mở app vào Home bình thường, không crash, version hiển thị 1.1.39.
+
+## 2026-12-16 — 1.1.41 (141): ngày nghỉ bị mở lại sau khi đăng nhập
+- Lỗi (báo từ Karate, cùng code): ngày nghỉ chỉ lưu PLAN_PROGRESS_ trên máy; lúc mở app/đăng nhập, tiến độ Firebase ghi đè → lùi ngày.
+- Sửa: setPlanProgress() đẩy luôn lên Firebase users/<uid>/programs (ngày tập, ngày nghỉ, reset); bản tải về dùng setPlanProgressFromCloud() chỉ nhận nếu lớn hơn trên máy.
