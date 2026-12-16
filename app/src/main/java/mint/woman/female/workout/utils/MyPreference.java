@@ -41,6 +41,28 @@ public class MyPreference {
     public void setPlanProgress(int id, int progress) {
         mEditor.putInt("PLAN_PROGRESS_" + id, progress);
         mEditor.apply();
+        // Keep the signed-in user's cloud copy in step. Rest days used to be saved only here, so the
+        // start-up Firebase read put them back to "not done" on every launch.
+        pushPlanProgress(id, progress);
+    }
+
+    /** Progress read from Firebase at start-up / sign-in: never moves local progress backwards. */
+    public void setPlanProgressFromCloud(int id, int progress) {
+        if (progress > getPlanProgress(id)) {
+            mEditor.putInt("PLAN_PROGRESS_" + id, progress);
+            mEditor.apply();
+        }
+    }
+
+    private static void pushPlanProgress(int id, int progress) {
+        try {
+            com.google.firebase.auth.FirebaseUser user = com.google.firebase.auth.FirebaseAuth.getInstance().getCurrentUser();
+            if (user == null) return;
+            com.google.firebase.database.FirebaseDatabase.getInstance().getReference("users").child(user.getUid())
+                    .child("programs").child(String.valueOf(id)).setValue(progress);
+        } catch (Throwable t) {
+            t.printStackTrace();
+        }
     }
 
     public int getCurrentId() {

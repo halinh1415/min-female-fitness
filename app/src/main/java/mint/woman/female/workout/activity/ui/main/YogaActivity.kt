@@ -537,7 +537,7 @@ class YogaActivity : AppCompatActivity(), OnHomeFragmentInteractionListener, OnS
                     val progress = programSnapshot.getValue(Int::class.java)
                     val programId = programSnapshot.key!!.toInt()
                     if (progress != null) {
-                        myPreference.setPlanProgress(programId, progress)
+                        myPreference.setPlanProgressFromCloud(programId, progress)
                     }
                 }
 
