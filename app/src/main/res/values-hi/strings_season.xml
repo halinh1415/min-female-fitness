@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 क्रिसमस और नया साल</string>
+    <string name="season_title" formatted="false">त्योहार का तोहफ़ा: Premium पर 50% छूट</string>
+    <string name="season_card_title" formatted="false">Premium पर 50% छूट</string>
+    <string name="season_subtitle">सभी अभ्यास और प्रोग्राम, बिना विज्ञापन — पूरे साल।</string>
+    <string name="season_price_year">%1$s/वर्ष</string>
+    <string name="season_ends_in">%1$s में समाप्त</string>
+    <string name="season_days_left">%1$d दिन %2$s</string>
+    <string name="season_ended">यह ऑफ़र समाप्त हो गया</string>
+    <string name="season_loading_price">कीमत लोड हो रही है…</string>
+    <string name="season_cta" formatted="false">50% छूट पाएँ</string>
+    <string name="season_card_cta">ऑफ़र देखें</string>
+    <string name="season_terms">%1$s प्रति वर्ष, रद्द करने तक अपने आप नवीनीकृत होता है। Google Play में कभी भी रद्द करें। Premium वैकल्पिक है।</string>
+    <string name="season_not_now">अभी नहीं</string>
+</resources>

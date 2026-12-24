@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 سال نو ۲۰۲۷</string>
+    <string name="challenge_title">چالش ۲۱ روزهٔ سال نو</string>
+    <string name="challenge_subtitle">هر روز یک جلسهٔ کوتاه، به مدت ۲۱ روز. سال را با یک عادت آرام و منظم شروع کنید.</string>
+    <string name="challenge_join">پیوستن رایگان</string>
+    <string name="challenge_progress">روز %1$d از %2$d</string>
+    <string name="challenge_start_day">شروع روز %1$d</string>
+    <string name="challenge_today_done">برای امروز تمام شد. تا فردا!</string>
+    <string name="challenge_finished_title">چالش کامل شد 🎉</string>
+    <string name="challenge_finished_sub">%1$d روز تمرین — شروعی عالی برای سال.</string>
+    <string name="challenge_close">بستن</string>
+</resources>

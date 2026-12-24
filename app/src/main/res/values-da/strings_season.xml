@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Jul og nytår</string>
+    <string name="season_title">Julegave: Premium til halv pris</string>
+    <string name="season_card_title" formatted="false">Premium −50 %</string>
+    <string name="season_subtitle">Alle øvelser og programmer uden reklamer — hele året.</string>
+    <string name="season_price_year">%1$s/år</string>
+    <string name="season_ends_in">Slutter om %1$s</string>
+    <string name="season_days_left">%1$d d %2$s</string>
+    <string name="season_ended">Tilbuddet er udløbet</string>
+    <string name="season_loading_price">Indlæser pris…</string>
+    <string name="season_cta" formatted="false">Få 50 % rabat</string>
+    <string name="season_card_cta">Se tilbud</string>
+    <string name="season_terms">%1$s om året, fornyes automatisk, indtil du opsiger. Opsig når som helst i Google Play. Premium er valgfrit.</string>
+    <string name="season_not_now">Ikke nu</string>
+</resources>

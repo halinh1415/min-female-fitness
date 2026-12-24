@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Jaunais gads 2027</string>
+    <string name="challenge_title">21 dienu Jaunā gada izaicinājums</string>
+    <string name="challenge_subtitle">Viena īsa nodarbība dienā 21 dienu. Sāciet gadu ar mierīgu, regulāru ieradumu.</string>
+    <string name="challenge_join">Pievienoties bez maksas</string>
+    <string name="challenge_progress">%1$d. diena no %2$d</string>
+    <string name="challenge_start_day">Sākt %1$d. dienu</string>
+    <string name="challenge_today_done">Šodienai pabeigts. Tiekamies rīt!</string>
+    <string name="challenge_finished_title">Izaicinājums pabeigts 🎉</string>
+    <string name="challenge_finished_sub">%1$d dienas treniņu — lielisks gada sākums.</string>
+    <string name="challenge_close">Aizvērt</string>
+</resources>

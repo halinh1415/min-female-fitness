@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Рождество и Новый год</string>
+    <string name="season_title" formatted="false">Праздничный подарок: Premium −50%</string>
+    <string name="season_card_title" formatted="false">Premium −50%</string>
+    <string name="season_subtitle">Все занятия и программы без рекламы — на целый год.</string>
+    <string name="season_price_year">%1$s/год</string>
+    <string name="season_ends_in">До конца %1$s</string>
+    <string name="season_days_left">%1$d д %2$s</string>
+    <string name="season_ended">Предложение завершилось</string>
+    <string name="season_loading_price">Загрузка цены…</string>
+    <string name="season_cta" formatted="false">Получить скидку 50%</string>
+    <string name="season_card_cta">Смотреть предложение</string>
+    <string name="season_terms">%1$s в год, продлевается автоматически до отмены. Отменить можно в любое время в Google Play. Premium не обязателен.</string>
+    <string name="season_not_now">Не сейчас</string>
+</resources>

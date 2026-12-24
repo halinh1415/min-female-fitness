@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Năm mới 2027</string>
+    <string name="challenge_title">Thử thách Năm mới 21 ngày</string>
+    <string name="challenge_subtitle">Mỗi ngày một bài tập ngắn trong 21 ngày. Khởi đầu năm mới khoẻ khoắn bằng thói quen đều đặn.</string>
+    <string name="challenge_join">Tham gia miễn phí</string>
+    <string name="challenge_progress">Ngày %1$d / %2$d</string>
+    <string name="challenge_start_day">Bắt đầu ngày %1$d</string>
+    <string name="challenge_today_done">Hôm nay xong rồi. Hẹn bạn ngày mai!</string>
+    <string name="challenge_finished_title">Hoàn thành thử thách 🎉</string>
+    <string name="challenge_finished_sub">%1$d ngày luyện tập — khởi đầu năm thật tuyệt.</string>
+    <string name="challenge_close">Đóng</string>
+</resources>

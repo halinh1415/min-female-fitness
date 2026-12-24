@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Natal e Ano Novo</string>
+    <string name="season_title" formatted="false">Presente de fim de ano: Premium com 50% off</string>
+    <string name="season_card_title" formatted="false">Premium com 50% off</string>
+    <string name="season_subtitle">Todas as sessões e programas, sem anúncios — o ano inteiro.</string>
+    <string name="season_price_year">%1$s/ano</string>
+    <string name="season_ends_in">Termina em %1$s</string>
+    <string name="season_days_left">%1$d d %2$s</string>
+    <string name="season_ended">Esta oferta terminou</string>
+    <string name="season_loading_price">Carregando preço…</string>
+    <string name="season_cta" formatted="false">Garantir 50% off</string>
+    <string name="season_card_cta">Ver oferta</string>
+    <string name="season_terms">%1$s por ano, renova automaticamente até o cancelamento. Cancele quando quiser no Google Play. O Premium é opcional.</string>
+    <string name="season_not_now">Agora não</string>
+</resources>

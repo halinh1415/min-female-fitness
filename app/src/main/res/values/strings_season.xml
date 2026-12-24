@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Christmas &amp; New Year</string>
+    <string name="season_title" formatted="false">Holiday Gift: Premium 50% Off</string>
+    <string name="season_card_title" formatted="false">50% Off Premium</string>
+    <string name="season_subtitle">Every workout, every program, ad-free — for the whole year.</string>
+    <string name="season_price_year">%1$s/year</string>
+    <string name="season_ends_in">Ends in %1$s</string>
+    <string name="season_days_left">%1$dd %2$s</string>
+    <string name="season_ended">This offer has ended</string>
+    <string name="season_loading_price">Loading price…</string>
+    <string name="season_cta" formatted="false">Claim 50% off</string>
+    <string name="season_card_cta">See offer</string>
+    <string name="season_terms">%1$s per year, renews automatically until canceled. Cancel anytime in Google Play. Premium is optional.</string>
+    <string name="season_not_now">Not now</string>
+</resources>

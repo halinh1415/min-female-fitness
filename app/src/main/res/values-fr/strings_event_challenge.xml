@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Nouvel An 2027</string>
+    <string name="challenge_title">Défi du Nouvel An : 21 jours</string>
+    <string name="challenge_subtitle">Une courte séance par jour pendant 21 jours. Commencez l\'année avec une habitude calme et régulière.</string>
+    <string name="challenge_join">Participer gratuitement</string>
+    <string name="challenge_progress">Jour %1$d sur %2$d</string>
+    <string name="challenge_start_day">Commencer le jour %1$d</string>
+    <string name="challenge_today_done">C\'est fait pour aujourd\'hui. À demain !</string>
+    <string name="challenge_finished_title">Défi terminé 🎉</string>
+    <string name="challenge_finished_sub">%1$d jours de pratique : un beau début d\'année.</string>
+    <string name="challenge_close">Fermer</string>
+</resources>

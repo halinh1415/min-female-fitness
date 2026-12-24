@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 عيد الميلاد ورأس السنة</string>
+    <string name="season_title">هدية العيد: خصم 50٪ على Premium</string>
+    <string name="season_card_title">خصم 50٪ على Premium</string>
+    <string name="season_subtitle">كل التمارين وكل البرامج بدون إعلانات — لمدة عام كامل.</string>
+    <string name="season_price_year">%1$s/سنة</string>
+    <string name="season_ends_in">ينتهي خلال %1$s</string>
+    <string name="season_days_left">%1$d يوم %2$s</string>
+    <string name="season_ended">انتهى هذا العرض</string>
+    <string name="season_loading_price">جارٍ تحميل السعر…</string>
+    <string name="season_cta">احصل على خصم 50٪</string>
+    <string name="season_card_cta">عرض التفاصيل</string>
+    <string name="season_terms">%1$s سنويًا، يتجدد تلقائيًا حتى الإلغاء. يمكنك الإلغاء في أي وقت عبر Google Play. الاشتراك اختياري.</string>
+    <string name="season_not_now">ليس الآن</string>
+</resources>

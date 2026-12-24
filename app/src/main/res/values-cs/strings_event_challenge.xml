@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Nový rok 2027</string>
+    <string name="challenge_title">Novoroční 21denní výzva</string>
+    <string name="challenge_subtitle">Jedno krátké cvičení denně po 21 dní. Začněte rok klidným a pravidelným návykem.</string>
+    <string name="challenge_join">Připojit se zdarma</string>
+    <string name="challenge_progress">Den %1$d z %2$d</string>
+    <string name="challenge_start_day">Začít den %1$d</string>
+    <string name="challenge_today_done">Pro dnešek hotovo. Uvidíme se zítra!</string>
+    <string name="challenge_finished_title">Výzva splněna 🎉</string>
+    <string name="challenge_finished_sub">%1$d dní cvičení — skvělý začátek roku.</string>
+    <string name="challenge_close">Zavřít</string>
+</resources>

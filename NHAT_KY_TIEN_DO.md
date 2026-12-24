@@ -611,3 +611,19 @@
 ## 2026-12-16 — 1.1.41 (141): ngày nghỉ bị mở lại sau khi đăng nhập
 - Lỗi (báo từ Karate, cùng code): ngày nghỉ chỉ lưu PLAN_PROGRESS_ trên máy; lúc mở app/đăng nhập, tiến độ Firebase ghi đè → lùi ngày.
 - Sửa: setPlanProgress() đẩy luôn lên Firebase users/<uid>/programs (ngày tập, ngày nghỉ, reset); bản tải về dùng setPlanProgressFromCloud() chỉ nhận nếu lớn hơn trên máy.
+
+## 2026-12-24 — Bộ theo mùa (Giáng sinh & Năm mới), chưa nâng version, chưa push
+- season/Season.kt (chép từ Home Workout, tông mận) + SeasonApp.kt (ngày tập lấy từ startTime bài passed, vì dateId Min là mili-giây).
+- HomeScreen: SeasonStrip dưới tiêu đề, SeasonSaleCard thay FlashSaleBanner trong đợt, ChallengeCard sau thẻ sale, SnowOverlay.
+- DiscountDialogFragment.java: ảnh lễ + tiêu đề đợt, ẩn chữ "50% off" to (vé tỉ lệ cố định), ô ngày "13d : giờ : phút".
+- Hộp sale tự hiện 1 lần/ngày, không hiện cho người mới chưa tập và chưa thấy popup "Bài tập đầu tiên".
+- Chuỗi: strings_season / strings_event_challenge (KHÔNG dùng strings_challenge.xml: file đó là ch_* có sẵn) / strings_theme.
+- Ảnh Flow cô gái: drawable-nodpi/season_sale.webp, season_banner.webp. Hướng dẫn FIREBASE_SU_KIEN.md.
+- Test máy ảo claude_api35 OK.
+
+## 2026-12-25 — Vé ưu đãi chuyển sang Jetpack Compose
+- DiscountDialogFragment.java (XML layout_dialog_discount) → DiscountDialogFragment.kt (Compose), cùng bố cục vé với Home Workout, giữ màu hồng Min, giữ điều khoản gia hạn + nền mờ.
+- API giữ nguyên: newInstance(), newInstance(ms), showIfPromoActive(), DismissListener.
+- Theme Theme_Black_NoTitleBar_Fullscreen (full_screen_dialog nổi để lại dải trắng trên/dưới).
+- layout_dialog_discount.xml + drawable bg_discount_* không còn dùng (để lại, có thể xoá sau).
+- Build OK, test máy ảo: vé lễ có ảnh, đếm ngày 12d, nút ✕ đóng OK.

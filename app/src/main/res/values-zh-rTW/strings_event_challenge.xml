@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 2027 新年</string>
+    <string name="challenge_title">新年21天挑戰</string>
+    <string name="challenge_subtitle">21天，每天一堂短課。用平靜而規律的習慣開啟新的一年。</string>
+    <string name="challenge_join">免費參加</string>
+    <string name="challenge_progress">第 %1$d / %2$d 天</string>
+    <string name="challenge_start_day">開始第 %1$d 天</string>
+    <string name="challenge_today_done">今天已完成，明天見！</string>
+    <string name="challenge_finished_title">挑戰完成 🎉</string>
+    <string name="challenge_finished_sub">練習了 %1$d 天 — 新年的美好開端。</string>
+    <string name="challenge_close">關閉</string>
+</resources>

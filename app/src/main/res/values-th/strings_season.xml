@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 คริสต์มาสและปีใหม่</string>
+    <string name="season_title" formatted="false">ของขวัญเทศกาล: Premium ลด 50%</string>
+    <string name="season_card_title" formatted="false">Premium ลด 50%</string>
+    <string name="season_subtitle">ทุกท่าฝึกและทุกโปรแกรม ไม่มีโฆษณา — ตลอดทั้งปี</string>
+    <string name="season_price_year">%1$s/ปี</string>
+    <string name="season_ends_in">สิ้นสุดใน %1$s</string>
+    <string name="season_days_left">%1$d วัน %2$s</string>
+    <string name="season_ended">ข้อเสนอนี้สิ้นสุดแล้ว</string>
+    <string name="season_loading_price">กำลังโหลดราคา…</string>
+    <string name="season_cta" formatted="false">รับส่วนลด 50%</string>
+    <string name="season_card_cta">ดูข้อเสนอ</string>
+    <string name="season_terms">%1$s ต่อปี ต่ออายุอัตโนมัติจนกว่าจะยกเลิก ยกเลิกได้ทุกเมื่อใน Google Play Premium เป็นทางเลือก</string>
+    <string name="season_not_now">ไว้ทีหลัง</string>
+</resources>

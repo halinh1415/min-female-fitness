@@ -132,4 +132,16 @@
     <key>voice</key>
     <value>{"woman":"en@de@es@fr@it@ja@ko@nl@pl@pt@ru@vi","man":"en@de@es@fr@it@ja@nl@pl@pt@ru@vi","Adam":"en","Bella":"en"}</value>
   </entry>
+	<entry>
+		<key>season_promo</key>
+		<value></value>
+	</entry>
+	<entry>
+		<key>event_challenge</key>
+		<value></value>
+	</entry>
+	<entry>
+		<key>season_theme</key>
+		<value></value>
+	</entry>
 </defaults>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Nyår 2027</string>
+    <string name="challenge_title">21 dagars nyårsutmaning</string>
+    <string name="challenge_subtitle">Ett kort pass om dagen i 21 dagar. Börja året med en lugn, stadig vana.</string>
+    <string name="challenge_join">Gå med gratis</string>
+    <string name="challenge_progress">Dag %1$d av %2$d</string>
+    <string name="challenge_start_day">Starta dag %1$d</string>
+    <string name="challenge_today_done">Klart för idag. Vi ses i morgon!</string>
+    <string name="challenge_finished_title">Utmaningen klar 🎉</string>
+    <string name="challenge_finished_sub">%1$d dagars träning — en fin start på året.</string>
+    <string name="challenge_close">Stäng</string>
+</resources>

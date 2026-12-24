@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Yeni Yıl 2027</string>
+    <string name="challenge_title">21 Günlük Yeni Yıl Meydan Okuması</string>
+    <string name="challenge_subtitle">21 gün boyunca her gün kısa bir seans. Yıla sakin ve düzenli bir alışkanlıkla başla.</string>
+    <string name="challenge_join">Ücretsiz katıl</string>
+    <string name="challenge_progress">Gün %1$d / %2$d</string>
+    <string name="challenge_start_day">%1$d. günü başlat</string>
+    <string name="challenge_today_done">Bugünlük tamam. Yarın görüşürüz!</string>
+    <string name="challenge_finished_title">Meydan okuma tamamlandı 🎉</string>
+    <string name="challenge_finished_sub">%1$d gün pratik — yıla harika bir başlangıç.</string>
+    <string name="challenge_close">Kapat</string>
+</resources>

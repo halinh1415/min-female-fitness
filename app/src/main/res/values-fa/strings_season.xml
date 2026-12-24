@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 کریسمس و سال نو</string>
+    <string name="season_title">هدیهٔ تعطیلات: ۵۰٪ تخفیف Premium</string>
+    <string name="season_card_title">۵۰٪ تخفیف Premium</string>
+    <string name="season_subtitle">همهٔ تمرین‌ها و برنامه‌ها بدون تبلیغ — برای یک سال کامل.</string>
+    <string name="season_price_year">%1$s/سال</string>
+    <string name="season_ends_in">پایان تا %1$s دیگر</string>
+    <string name="season_days_left">%1$d روز %2$s</string>
+    <string name="season_ended">این پیشنهاد به پایان رسید</string>
+    <string name="season_loading_price">در حال بارگیری قیمت…</string>
+    <string name="season_cta">دریافت ۵۰٪ تخفیف</string>
+    <string name="season_card_cta">دیدن پیشنهاد</string>
+    <string name="season_terms">%1$s در سال، تا زمان لغو خودکار تمدید می‌شود. هر زمان در Google Play لغو کنید. Premium اختیاری است.</string>
+    <string name="season_not_now">الان نه</string>
+</resources>

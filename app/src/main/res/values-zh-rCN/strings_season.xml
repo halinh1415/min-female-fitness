@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 圣诞 &amp; 新年</string>
+    <string name="season_title">节日礼物：高级版五折</string>
+    <string name="season_card_title">高级版五折</string>
+    <string name="season_subtitle">所有练习和课程，无广告 — 畅享一整年。</string>
+    <string name="season_price_year">%1$s/年</string>
+    <string name="season_ends_in">剩余 %1$s</string>
+    <string name="season_days_left">%1$d天 %2$s</string>
+    <string name="season_ended">此优惠已结束</string>
+    <string name="season_loading_price">正在加载价格…</string>
+    <string name="season_cta">领取五折优惠</string>
+    <string name="season_card_cta">查看优惠</string>
+    <string name="season_terms">每年 %1$s，自动续订直至取消。可随时在 Google Play 中取消。高级版为可选项。</string>
+    <string name="season_not_now">以后再说</string>
+</resources>

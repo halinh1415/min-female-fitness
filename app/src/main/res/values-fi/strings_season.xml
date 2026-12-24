@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Joulu ja uusivuosi</string>
+    <string name="season_title" formatted="false">Juhlalahja: Premium −50 %</string>
+    <string name="season_card_title" formatted="false">Premium −50 %</string>
+    <string name="season_subtitle">Kaikki harjoitukset ja ohjelmat ilman mainoksia — koko vuoden.</string>
+    <string name="season_price_year">%1$s/vuosi</string>
+    <string name="season_ends_in">Päättyy %1$s kuluttua</string>
+    <string name="season_days_left">%1$d pv %2$s</string>
+    <string name="season_ended">Tarjous on päättynyt</string>
+    <string name="season_loading_price">Ladataan hintaa…</string>
+    <string name="season_cta" formatted="false">Lunasta 50 % alennus</string>
+    <string name="season_card_cta">Katso tarjous</string>
+    <string name="season_terms">%1$s vuodessa, uusiutuu automaattisesti, kunnes peruutat. Peruuta milloin tahansa Google Playssa. Premium on vapaaehtoinen.</string>
+    <string name="season_not_now">Ei nyt</string>
+</resources>

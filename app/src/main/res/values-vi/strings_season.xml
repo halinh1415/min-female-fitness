@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Giáng sinh &amp; Năm mới</string>
+    <string name="season_title" formatted="false">Quà mừng lễ: Premium giảm 50%</string>
+    <string name="season_card_title" formatted="false">Premium giảm 50%</string>
+    <string name="season_subtitle">Mọi bài tập, mọi chương trình, không quảng cáo — cả năm.</string>
+    <string name="season_price_year">%1$s/năm</string>
+    <string name="season_ends_in">Kết thúc sau %1$s</string>
+    <string name="season_days_left">%1$d ngày %2$s</string>
+    <string name="season_ended">Ưu đãi đã kết thúc</string>
+    <string name="season_loading_price">Đang tải giá…</string>
+    <string name="season_cta" formatted="false">Nhận ưu đãi 50%</string>
+    <string name="season_card_cta">Xem ưu đãi</string>
+    <string name="season_terms">%1$s mỗi năm, tự động gia hạn cho tới khi bạn huỷ. Huỷ bất cứ lúc nào trên Google Play. Premium không bắt buộc.</string>
+    <string name="season_not_now">Để sau</string>
+</resources>

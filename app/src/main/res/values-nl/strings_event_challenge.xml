@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Nieuwjaar 2027</string>
+    <string name="challenge_title">21-daagse nieuwjaarsuitdaging</string>
+    <string name="challenge_subtitle">21 dagen lang elke dag één korte sessie. Begin het jaar met een rustige, vaste gewoonte.</string>
+    <string name="challenge_join">Gratis meedoen</string>
+    <string name="challenge_progress">Dag %1$d van %2$d</string>
+    <string name="challenge_start_day">Start dag %1$d</string>
+    <string name="challenge_today_done">Klaar voor vandaag. Tot morgen!</string>
+    <string name="challenge_finished_title">Uitdaging voltooid 🎉</string>
+    <string name="challenge_finished_sub">%1$d dagen oefenen — een mooie start van het jaar.</string>
+    <string name="challenge_close">Sluiten</string>
+</resources>

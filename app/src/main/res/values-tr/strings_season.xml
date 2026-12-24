@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Noel ve Yılbaşı</string>
+    <string name="season_title" formatted="false">Bayram hediyesi: Premium %50 indirimli</string>
+    <string name="season_card_title" formatted="false">Premium %50 indirim</string>
+    <string name="season_subtitle">Tüm egzersizler ve programlar reklamsız — bir yıl boyunca.</string>
+    <string name="season_price_year">%1$s/yıl</string>
+    <string name="season_ends_in">%1$s sonra bitiyor</string>
+    <string name="season_days_left">%1$d g %2$s</string>
+    <string name="season_ended">Bu teklif sona erdi</string>
+    <string name="season_loading_price">Fiyat yükleniyor…</string>
+    <string name="season_cta" formatted="false">%50 indirimi al</string>
+    <string name="season_card_cta">Teklifi gör</string>
+    <string name="season_terms">Yılda %1$s, iptal edene kadar otomatik yenilenir. Google Play\'den istediğin zaman iptal et. Premium isteğe bağlıdır.</string>
+    <string name="season_not_now">Şimdi değil</string>
+</resources>

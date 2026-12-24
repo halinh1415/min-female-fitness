@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 عام جديد 2027</string>
+    <string name="challenge_title">تحدي العام الجديد لمدة 21 يومًا</string>
+    <string name="challenge_subtitle">جلسة قصيرة كل يوم لمدة 21 يومًا. ابدأ العام بعادة هادئة ومنتظمة.</string>
+    <string name="challenge_join">انضم مجانًا</string>
+    <string name="challenge_progress">اليوم %1$d من %2$d</string>
+    <string name="challenge_start_day">ابدأ اليوم %1$d</string>
+    <string name="challenge_today_done">انتهيت لليوم. نراك غدًا!</string>
+    <string name="challenge_finished_title">اكتمل التحدي 🎉</string>
+    <string name="challenge_finished_sub">%1$d يومًا من التمرين — بداية رائعة للعام.</string>
+    <string name="challenge_close">إغلاق</string>
+</resources>

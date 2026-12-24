@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 New Year 2027</string>
+    <string name="challenge_title">21-Day New Year Challenge</string>
+    <string name="challenge_subtitle">One short workout a day for 21 days. Start the year strong with a steady habit.</string>
+    <string name="challenge_join">Join for free</string>
+    <string name="challenge_progress">Day %1$d of %2$d</string>
+    <string name="challenge_start_day">Start day %1$d</string>
+    <string name="challenge_today_done">Done for today. See you tomorrow!</string>
+    <string name="challenge_finished_title">Challenge complete 🎉</string>
+    <string name="challenge_finished_sub">%1$d days of practice — a great start to the year.</string>
+    <string name="challenge_close">Close</string>
+</resources>

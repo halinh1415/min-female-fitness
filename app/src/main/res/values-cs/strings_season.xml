@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Vánoce a Nový rok</string>
+    <string name="season_title">Sváteční dárek: Premium za polovic</string>
+    <string name="season_card_title" formatted="false">Premium −50 %</string>
+    <string name="season_subtitle">Všechna cvičení a programy bez reklam — na celý rok.</string>
+    <string name="season_price_year">%1$s/rok</string>
+    <string name="season_ends_in">Končí za %1$s</string>
+    <string name="season_days_left">%1$d d %2$s</string>
+    <string name="season_ended">Nabídka skončila</string>
+    <string name="season_loading_price">Načítání ceny…</string>
+    <string name="season_cta" formatted="false">Získat slevu 50 %</string>
+    <string name="season_card_cta">Zobrazit nabídku</string>
+    <string name="season_terms">%1$s ročně, automaticky se obnovuje, dokud nezrušíte. Zrušit můžete kdykoli v Google Play. Premium je volitelné.</string>
+    <string name="season_not_now">Teď ne</string>
+</resources>

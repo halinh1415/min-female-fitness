@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Año Nuevo 2027</string>
+    <string name="challenge_title">Reto de Año Nuevo de 21 días</string>
+    <string name="challenge_subtitle">Una sesión corta al día durante 21 días. Empieza el año con un hábito tranquilo y constante.</string>
+    <string name="challenge_join">Únete gratis</string>
+    <string name="challenge_progress">Día %1$d de %2$d</string>
+    <string name="challenge_start_day">Empezar el día %1$d</string>
+    <string name="challenge_today_done">Listo por hoy. ¡Nos vemos mañana!</string>
+    <string name="challenge_finished_title">Reto completado 🎉</string>
+    <string name="challenge_finished_sub">%1$d días de práctica: un gran comienzo de año.</string>
+    <string name="challenge_close">Cerrar</string>
+</resources>

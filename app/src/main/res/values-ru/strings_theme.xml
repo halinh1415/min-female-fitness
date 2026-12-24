@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_greeting_xmas">🎄 Счастливого Рождества</string>
+    <string name="theme_greeting_new_year">🎆 С Новым 2027 годом</string>
+</resources>

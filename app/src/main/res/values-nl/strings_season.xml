@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Kerst &amp; Nieuwjaar</string>
+    <string name="season_title" formatted="false">Feestcadeau: Premium 50% korting</string>
+    <string name="season_card_title" formatted="false">Premium −50%</string>
+    <string name="season_subtitle">Alle oefeningen en programma\'s, zonder advertenties — een heel jaar.</string>
+    <string name="season_price_year">%1$s/jaar</string>
+    <string name="season_ends_in">Eindigt over %1$s</string>
+    <string name="season_days_left">%1$d d %2$s</string>
+    <string name="season_ended">Deze aanbieding is afgelopen</string>
+    <string name="season_loading_price">Prijs laden…</string>
+    <string name="season_cta" formatted="false">Pak 50% korting</string>
+    <string name="season_card_cta">Bekijk aanbieding</string>
+    <string name="season_terms">%1$s per jaar, wordt automatisch verlengd tot je opzegt. Altijd op te zeggen via Google Play. Premium is optioneel.</string>
+    <string name="season_not_now">Niet nu</string>
+</resources>

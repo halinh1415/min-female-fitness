@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Święta i Nowy Rok</string>
+    <string name="season_title" formatted="false">Świąteczny prezent: Premium −50%</string>
+    <string name="season_card_title" formatted="false">Premium −50%</string>
+    <string name="season_subtitle">Wszystkie ćwiczenia i programy bez reklam — przez cały rok.</string>
+    <string name="season_price_year">%1$s/rok</string>
+    <string name="season_ends_in">Kończy się za %1$s</string>
+    <string name="season_days_left">%1$d d %2$s</string>
+    <string name="season_ended">Ta oferta się zakończyła</string>
+    <string name="season_loading_price">Wczytywanie ceny…</string>
+    <string name="season_cta" formatted="false">Odbierz 50% zniżki</string>
+    <string name="season_card_cta">Zobacz ofertę</string>
+    <string name="season_terms">%1$s rocznie, odnawia się automatycznie do czasu anulowania. Anuluj w dowolnym momencie w Google Play. Premium jest opcjonalne.</string>
+    <string name="season_not_now">Nie teraz</string>
+</resources>

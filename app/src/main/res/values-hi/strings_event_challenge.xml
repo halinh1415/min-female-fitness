@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 नया साल 2027</string>
+    <string name="challenge_title">21 दिन का नए साल का चैलेंज</string>
+    <string name="challenge_subtitle">21 दिनों तक रोज़ एक छोटा सत्र। साल की शुरुआत एक शांत, नियमित आदत से करें।</string>
+    <string name="challenge_join">मुफ़्त में जुड़ें</string>
+    <string name="challenge_progress">दिन %1$d / %2$d</string>
+    <string name="challenge_start_day">दिन %1$d शुरू करें</string>
+    <string name="challenge_today_done">आज का पूरा हुआ। कल मिलते हैं!</string>
+    <string name="challenge_finished_title">चैलेंज पूरा हुआ 🎉</string>
+    <string name="challenge_finished_sub">%1$d दिन का अभ्यास — साल की शानदार शुरुआत।</string>
+    <string name="challenge_close">बंद करें</string>
+</resources>

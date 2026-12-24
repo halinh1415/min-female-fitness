@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 크리스마스 &amp; 새해</string>
+    <string name="season_title" formatted="false">연말 선물: 프리미엄 50% 할인</string>
+    <string name="season_card_title" formatted="false">프리미엄 50% 할인</string>
+    <string name="season_subtitle">모든 운동과 프로그램을 광고 없이 — 1년 내내.</string>
+    <string name="season_price_year">%1$s/년</string>
+    <string name="season_ends_in">%1$s 후 종료</string>
+    <string name="season_days_left">%1$d일 %2$s</string>
+    <string name="season_ended">이 혜택은 종료되었습니다</string>
+    <string name="season_loading_price">가격 불러오는 중…</string>
+    <string name="season_cta" formatted="false">50% 할인 받기</string>
+    <string name="season_card_cta">혜택 보기</string>
+    <string name="season_terms">연 %1$s, 해지할 때까지 자동 갱신됩니다. Google Play에서 언제든 해지할 수 있습니다. 프리미엄은 선택 사항입니다.</string>
+    <string name="season_not_now">나중에</string>
+</resources>

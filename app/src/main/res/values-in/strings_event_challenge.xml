@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Tahun Baru 2027</string>
+    <string name="challenge_title">Tantangan Tahun Baru 21 Hari</string>
+    <string name="challenge_subtitle">Satu sesi singkat setiap hari selama 21 hari. Mulai tahun dengan kebiasaan yang tenang dan teratur.</string>
+    <string name="challenge_join">Ikut gratis</string>
+    <string name="challenge_progress">Hari %1$d dari %2$d</string>
+    <string name="challenge_start_day">Mulai hari %1$d</string>
+    <string name="challenge_today_done">Selesai untuk hari ini. Sampai besok!</string>
+    <string name="challenge_finished_title">Tantangan selesai 🎉</string>
+    <string name="challenge_finished_sub">%1$d hari berlatih — awal tahun yang hebat.</string>
+    <string name="challenge_close">Tutup</string>
+</resources>

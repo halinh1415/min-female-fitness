@@ -51,6 +51,12 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import mint.woman.female.workout.R
+import mint.woman.female.workout.season.ChallengeCard
+import mint.woman.female.workout.season.ChallengeState
+import mint.woman.female.workout.season.SeasonProgram
+import mint.woman.female.workout.season.SeasonSaleCard
+import mint.woman.female.workout.season.SeasonStrip
+import mint.woman.female.workout.season.SnowOverlay
 import mint.woman.female.workout.activity.ui.compose.GlideImage
 import mint.woman.female.workout.activity.ui.compose.MinButton
 import mint.woman.female.workout.activity.ui.compose.MinCard
@@ -109,6 +115,15 @@ class HomeUiState {
 
     /** Tiến độ từng chương trình (ngày đã tập) – đọc lại mỗi lần quay về màn. */
     var planProgress by mutableStateOf<Map<Int, Int>>(emptyMap())
+
+    /** Đợt sale theo mùa (SeasonPromo): thẻ ảnh lễ thay thẻ Flash Sale. */
+    var seasonalPromo by mutableStateOf(false)
+    /** Thử thách theo sự kiện (EventChallenge), null = không hiện. */
+    var challenge by mutableStateOf<ChallengeState?>(null)
+    /** Giao diện lễ (SeasonTheme): lời chào ở dải ảnh đầu Home, null = giao diện thường. */
+    var themeGreeting by mutableStateOf<String?>(null)
+    /** >0: chạy tuyết rơi (1 lần / lần mở app). */
+    var snowKey by mutableIntStateOf(0)
 }
 
 interface HomeActions {
@@ -133,6 +148,10 @@ interface HomeActions {
     /** Popup buổi tập đầu tiên: bấm bắt đầu mở [program]; cả hai cách đóng đều không mời lại. */
     fun onStartFirstWorkout(program: ProgramObject)
     fun onFirstWorkoutDismissed()
+
+    fun onChallengeJoin() {}
+    fun onChallengeStart(program: SeasonProgram) {}
+    fun onChallengeClose() {}
 }
 
 // ---------------------------------------------------------------- screen
@@ -141,6 +160,7 @@ interface HomeActions {
 fun HomeScreen(state: HomeUiState, actions: HomeActions) {
     // Column cuộn thường thay vì LazyColumn (như Tai Chi): Home chỉ ~10 khối, dựng sẵn hết thì lúc cuộn
     // không phải dựng thêm khối mới (đo trên S8+: LazyColumn giật hơn hẳn trên máy cũ).
+    Box(Modifier.fillMaxSize()) {
     Column(
         Modifier
             .fillMaxSize()
@@ -150,11 +170,21 @@ fun HomeScreen(state: HomeUiState, actions: HomeActions) {
     ) {
         HeroAndCoach(state, actions)
         state.promoEndsAt?.let { endsAt ->
-            FlashSaleBanner(
-                endsAt = endsAt,
-                onExpired = actions::onPromoExpired,
-                onClick = actions::onFlashSale,
-                modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 14.dp),
+            if (state.seasonalPromo) {
+                SeasonSaleCard(endsAt, actions::onFlashSale, actions::onPromoExpired, Modifier.padding(start = 16.dp, end = 16.dp, top = 14.dp))
+            } else {
+                FlashSaleBanner(
+                    endsAt = endsAt,
+                    onExpired = actions::onPromoExpired,
+                    onClick = actions::onFlashSale,
+                    modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 14.dp),
+                )
+            }
+        }
+        state.challenge?.let { challenge ->
+            ChallengeCard(
+                challenge, actions::onChallengeJoin, actions::onChallengeStart, actions::onChallengeClose,
+                Modifier.padding(start = 16.dp, end = 16.dp, top = 14.dp),
             )
         }
         PersonalPlanCard(state, actions, Modifier.padding(start = 16.dp, end = 16.dp, top = 14.dp, bottom = 4.dp))
@@ -189,6 +219,8 @@ fun HomeScreen(state: HomeUiState, actions: HomeActions) {
     val first = state.personalPlan ?: state.suggestion
     if (state.firstWorkoutNudge && first != null) {
         FirstWorkoutDialog(first, onStart = { actions.onStartFirstWorkout(first) }, onDismiss = actions::onFirstWorkoutDismissed)
+    }
+    if (state.snowKey > 0) key(state.snowKey) { SnowOverlay() }
     }
 }
 
@@ -343,6 +375,9 @@ private fun HeroAndCoach(state: HomeUiState, actions: HomeActions) {
                     modifier = Modifier.size(26.dp)
                 )
             }
+        }
+        state.themeGreeting?.let { greeting ->
+            SeasonStrip(greeting, Modifier.padding(start = 16.dp, end = 16.dp, bottom = 12.dp))
         }
         Column(Modifier.padding(horizontal = 16.dp)) {
             Text(state.dateText, fontSize = 14.sp, color = MinColor.TextMuted)

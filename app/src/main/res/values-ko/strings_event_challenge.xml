@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 2027 새해</string>
+    <string name="challenge_title">새해 21일 챌린지</string>
+    <string name="challenge_subtitle">21일 동안 하루 한 번 짧은 운동. 차분하고 꾸준한 습관으로 새해를 시작하세요.</string>
+    <string name="challenge_join">무료로 참여</string>
+    <string name="challenge_progress">%2$d일 중 %1$d일째</string>
+    <string name="challenge_start_day">%1$d일째 시작</string>
+    <string name="challenge_today_done">오늘은 완료! 내일 만나요.</string>
+    <string name="challenge_finished_title">챌린지 완료 🎉</string>
+    <string name="challenge_finished_sub">%1$d일 동안 연습 — 멋진 새해 시작이에요.</string>
+    <string name="challenge_close">닫기</string>
+</resources>

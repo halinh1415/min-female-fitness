@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 ปีใหม่ 2027</string>
+    <string name="challenge_title">ชาเลนจ์ปีใหม่ 21 วัน</string>
+    <string name="challenge_subtitle">ฝึกสั้น ๆ วันละครั้ง ต่อเนื่อง 21 วัน เริ่มต้นปีด้วยนิสัยที่สงบและสม่ำเสมอ</string>
+    <string name="challenge_join">เข้าร่วมฟรี</string>
+    <string name="challenge_progress">วันที่ %1$d จาก %2$d</string>
+    <string name="challenge_start_day">เริ่มวันที่ %1$d</string>
+    <string name="challenge_today_done">วันนี้เสร็จแล้ว พบกันพรุ่งนี้!</string>
+    <string name="challenge_finished_title">ชาเลนจ์สำเร็จ 🎉</string>
+    <string name="challenge_finished_sub">ฝึก %1$d วัน — จุดเริ่มต้นปีที่ยอดเยี่ยม</string>
+    <string name="challenge_close">ปิด</string>
+</resources>

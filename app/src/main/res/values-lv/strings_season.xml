@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Ziemassvētki un Jaunais gads</string>
+    <string name="season_title" formatted="false">Svētku dāvana: Premium ar 50% atlaidi</string>
+    <string name="season_card_title" formatted="false">Premium −50%</string>
+    <string name="season_subtitle">Visi vingrinājumi un programmas bez reklāmām — visu gadu.</string>
+    <string name="season_price_year">%1$s/gadā</string>
+    <string name="season_ends_in">Beidzas pēc %1$s</string>
+    <string name="season_days_left">%1$d d %2$s</string>
+    <string name="season_ended">Piedāvājums ir beidzies</string>
+    <string name="season_loading_price">Ielādē cenu…</string>
+    <string name="season_cta" formatted="false">Saņemt 50% atlaidi</string>
+    <string name="season_card_cta">Skatīt piedāvājumu</string>
+    <string name="season_terms">%1$s gadā, automātiski atjaunojas, līdz atcelsiet. Atceliet jebkurā laikā Google Play. Premium nav obligāts.</string>
+    <string name="season_not_now">Ne tagad</string>
+</resources>

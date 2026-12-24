@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Neujahr 2027</string>
+    <string name="challenge_title">21-Tage-Neujahrs-Challenge</string>
+    <string name="challenge_subtitle">21 Tage lang jeden Tag eine kurze Einheit. Starte das Jahr mit einer ruhigen, festen Gewohnheit.</string>
+    <string name="challenge_join">Kostenlos mitmachen</string>
+    <string name="challenge_progress">Tag %1$d von %2$d</string>
+    <string name="challenge_start_day">Tag %1$d starten</string>
+    <string name="challenge_today_done">Für heute geschafft. Bis morgen!</string>
+    <string name="challenge_finished_title">Challenge geschafft 🎉</string>
+    <string name="challenge_finished_sub">%1$d Tage Übung — ein toller Start ins Jahr.</string>
+    <string name="challenge_close">Schließen</string>
+</resources>

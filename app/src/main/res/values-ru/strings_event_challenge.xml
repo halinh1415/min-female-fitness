@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Новый год 2027</string>
+    <string name="challenge_title">21-дневный новогодний челлендж</string>
+    <string name="challenge_subtitle">Одно короткое занятие в день в течение 21 дня. Начните год со спокойной, регулярной привычки.</string>
+    <string name="challenge_join">Участвовать бесплатно</string>
+    <string name="challenge_progress">День %1$d из %2$d</string>
+    <string name="challenge_start_day">Начать день %1$d</string>
+    <string name="challenge_today_done">На сегодня всё. До завтра!</string>
+    <string name="challenge_finished_title">Челлендж пройден 🎉</string>
+    <string name="challenge_finished_sub">%1$d дней практики — отличное начало года.</string>
+    <string name="challenge_close">Закрыть</string>
+</resources>

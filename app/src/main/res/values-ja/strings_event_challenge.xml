@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 2027年 新年</string>
+    <string name="challenge_title">新年21日間チャレンジ</string>
+    <string name="challenge_subtitle">21日間、毎日短いレッスンをひとつ。穏やかで続けやすい習慣で新年を始めましょう。</string>
+    <string name="challenge_join">無料で参加</string>
+    <string name="challenge_progress">%2$d日中 %1$d日目</string>
+    <string name="challenge_start_day">%1$d日目を始める</string>
+    <string name="challenge_today_done">今日は完了。また明日！</string>
+    <string name="challenge_finished_title">チャレンジ達成 🎉</string>
+    <string name="challenge_finished_sub">%1$d日間の練習 — 素晴らしい一年のスタートです。</string>
+    <string name="challenge_close">閉じる</string>
+</resources>

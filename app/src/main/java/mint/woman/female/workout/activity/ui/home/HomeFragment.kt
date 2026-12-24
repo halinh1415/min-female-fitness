@@ -23,6 +23,10 @@ import com.google.firebase.analytics.FirebaseAnalytics
 import com.google.firebase.crashlytics.FirebaseCrashlytics
 import mint.woman.female.workout.FitnessApplication
 import mint.woman.female.workout.R
+import mint.woman.female.workout.season.EventChallenge
+import mint.woman.female.workout.season.SeasonProgram
+import mint.woman.female.workout.season.SeasonPromo
+import mint.woman.female.workout.season.SeasonTheme
 import mint.woman.female.workout.activity.ExploreDetailActivity
 import mint.woman.female.workout.activity.ui.compose.MinTheme
 import mint.woman.female.workout.activity.ui.history.HistoryActivity
@@ -164,7 +168,14 @@ class HomeFragment : Fragment(), HomeActions {
         super.onResume()
         programLaunchInFlight = false
         state.isPremium = pref.isPremiumMember
+        // Đợt sale theo mùa: kéo hạn ưu đãi tới hết đợt trước khi đọc PaywallPromo.
+        val seasonEnd = SeasonPromo.sync(requireContext())
         state.promoEndsAt = if (pref.isPremiumMember) null else PaywallPromo.activeEndTime(requireContext())
+        state.seasonalPromo = seasonEnd != null && state.promoEndsAt?.let { it <= seasonEnd } == true
+        state.themeGreeting = SeasonTheme.greeting(requireContext())
+        if (state.themeGreeting != null) state.snowKey = SeasonTheme.nextSnowKey(state.snowKey)
+        refreshChallenge()
+        if (state.seasonalPromo && SeasonPromo.shouldShowDialog(requireContext())) maybeShowSeasonDialog()
         state.personalPlan = PersonalPlanStore.program(requireContext())
         state.weekReview = PersonalPlanStore.pendingReviewWeek(requireContext())
         state.weekReviewInjuries = PersonalPlanStore.settings(requireContext())?.injuries.orEmpty().sortedBy { it.ordinal }
@@ -461,6 +472,43 @@ class HomeFragment : Fragment(), HomeActions {
                     .putExtra(PremiumActivity.EXTRA_SOURCE, "flash_sale"),
             )
         }
+    }
+
+    /** Hộp sale lễ tự hiện 1 lần/ngày, nhưng không chồng lên popup "Bài tập đầu tiên" của người mới chưa tập. */
+    private fun maybeShowSeasonDialog() {
+        val context = requireContext().applicationContext
+        viewLifecycleOwner.lifecycleScope.launch {
+            val hasHistory = withContext(Dispatchers.IO) {
+                runCatching { HistoryDatabase.getDatabase(context).historyDao().countHistory() > 0 }.getOrDefault(false)
+            }
+            val nudgeSeen = androidx.preference.PreferenceManager.getDefaultSharedPreferences(context).getBoolean(PREF_FIRST_WORKOUT_NUDGE, false)
+            if (!hasHistory && !nudgeSeen) return@launch
+            val activity = activity ?: return@launch
+            SeasonPromo.markDialogShown(context)
+            DiscountDialogFragment.showIfPromoActive(activity)
+        }
+    }
+
+    private fun refreshChallenge() {
+        val context = requireContext().applicationContext
+        viewLifecycleOwner.lifecycleScope.launch {
+            state.challenge = withContext(Dispatchers.IO) { EventChallenge.state(context) }
+        }
+    }
+
+    override fun onChallengeJoin() {
+        EventChallenge.join(requireContext())
+        refreshChallenge()
+    }
+
+    override fun onChallengeStart(program: SeasonProgram) {
+        EventChallenge.log(requireContext(), "challenge_start_day", (state.challenge?.done ?: 0) + 1)
+        listener?.onGotoPlan(program.payload as ProgramObject)
+    }
+
+    override fun onChallengeClose() {
+        EventChallenge.close(requireContext())
+        refreshChallenge()
     }
 
     override fun onPromoExpired() {

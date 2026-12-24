@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Jul &amp; nyår</string>
+    <string name="season_title">Julklapp: Premium till halva priset</string>
+    <string name="season_card_title" formatted="false">Premium −50 %</string>
+    <string name="season_subtitle">Alla pass och program utan reklam — ett helt år.</string>
+    <string name="season_price_year">%1$s/år</string>
+    <string name="season_ends_in">Slutar om %1$s</string>
+    <string name="season_days_left">%1$d d %2$s</string>
+    <string name="season_ended">Erbjudandet har upphört</string>
+    <string name="season_loading_price">Laddar pris…</string>
+    <string name="season_cta" formatted="false">Få 50 % rabatt</string>
+    <string name="season_card_cta">Se erbjudandet</string>
+    <string name="season_terms">%1$s per år, förnyas automatiskt tills du säger upp. Säg upp när som helst i Google Play. Premium är valfritt.</string>
+    <string name="season_not_now">Inte nu</string>
+</resources>

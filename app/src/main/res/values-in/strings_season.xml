@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="season_badge">🎄 Natal &amp; Tahun Baru</string>
+    <string name="season_title" formatted="false">Hadiah liburan: Premium diskon 50%</string>
+    <string name="season_card_title" formatted="false">Premium diskon 50%</string>
+    <string name="season_subtitle">Semua latihan dan program tanpa iklan — selama setahun penuh.</string>
+    <string name="season_price_year">%1$s/tahun</string>
+    <string name="season_ends_in">Berakhir dalam %1$s</string>
+    <string name="season_days_left">%1$d h %2$s</string>
+    <string name="season_ended">Penawaran ini telah berakhir</string>
+    <string name="season_loading_price">Memuat harga…</string>
+    <string name="season_cta" formatted="false">Ambil diskon 50%</string>
+    <string name="season_card_cta">Lihat penawaran</string>
+    <string name="season_terms">%1$s per tahun, diperpanjang otomatis hingga dibatalkan. Batalkan kapan saja di Google Play. Premium bersifat opsional.</string>
+    <string name="season_not_now">Nanti saja</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_greeting_xmas">🎄 God jul</string>
+    <string name="theme_greeting_new_year">🎆 Gott nytt år 2027</string>
+</resources>

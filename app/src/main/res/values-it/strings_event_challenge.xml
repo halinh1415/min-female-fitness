@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Capodanno 2027</string>
+    <string name="challenge_title">Sfida di Capodanno di 21 giorni</string>
+    <string name="challenge_subtitle">Una breve sessione al giorno per 21 giorni. Inizia l\'anno con un\'abitudine calma e costante.</string>
+    <string name="challenge_join">Partecipa gratis</string>
+    <string name="challenge_progress">Giorno %1$d di %2$d</string>
+    <string name="challenge_start_day">Inizia il giorno %1$d</string>
+    <string name="challenge_today_done">Fatto per oggi. A domani!</string>
+    <string name="challenge_finished_title">Sfida completata 🎉</string>
+    <string name="challenge_finished_sub">%1$d giorni di pratica: un ottimo inizio d\'anno.</string>
+    <string name="challenge_close">Chiudi</string>
+</resources>

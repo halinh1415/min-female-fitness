@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="challenge_badge">🎆 Uusivuosi 2027</string>
+    <string name="challenge_title">21 päivän uudenvuoden haaste</string>
+    <string name="challenge_subtitle">Yksi lyhyt harjoitus päivässä 21 päivän ajan. Aloita vuosi rauhallisella, säännöllisellä tavalla.</string>
+    <string name="challenge_join">Liity ilmaiseksi</string>
+    <string name="challenge_progress">Päivä %1$d/%2$d</string>
+    <string name="challenge_start_day">Aloita päivä %1$d</string>
+    <string name="challenge_today_done">Tämä päivä tehty. Nähdään huomenna!</string>
+    <string name="challenge_finished_title">Haaste suoritettu 🎉</string>
+    <string name="challenge_finished_sub">%1$d päivää harjoittelua — upea alku vuodelle.</string>
+    <string name="challenge_close">Sulje</string>
+</resources>
