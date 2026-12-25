@@ -9,6 +9,9 @@ import androidx.annotation.DrawableRes
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -67,6 +70,10 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.concurrent.TimeUnit
 import kotlin.math.sin
+import kotlin.math.PI
+import kotlin.math.cos
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.DrawScope
 import kotlin.random.Random
 
 /*
@@ -552,6 +559,7 @@ fun SeasonStrip(greeting: String, modifier: Modifier = Modifier, textColor: Colo
                 Brush.horizontalGradient(0f to scrim.copy(alpha = 0.85f), 0.55f to scrim.copy(alpha = 0.4f), 1f to scrim.copy(alpha = 0f)),
             ),
         )
+        StripSnow(Modifier.matchParentSize())
         Text(
             greeting, color = textColor, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold,
             modifier = Modifier.align(Alignment.CenterStart).padding(start = 20.dp, end = 120.dp),
@@ -560,20 +568,38 @@ fun SeasonStrip(greeting: String, modifier: Modifier = Modifier, textColor: Colo
     }
 }
 
-private class Flake(val x: Float, val y: Float, val r: Float, val speed: Float, val drift: Float, val phase: Float)
+private class Flake(val x: Float, val y: Float, val r: Float, val speed: Float, val drift: Float, val phase: Float) {
+    /** ~ một nửa số hạt vẽ thành bông 6 cánh, còn lại là hạt tròn nhỏ. */
+    val shaped: Boolean = (x * 1000f).toInt() % 2 == 0
+}
 
-/** Tuyết rơi nhẹ ~8 giây rồi bỏ hẳn; không nhận chạm; tắt khi máy bỏ hiệu ứng động. Đặt trong Box(fillMaxSize). */
-@Composable
-fun SnowOverlay(modifier: Modifier = Modifier, durationMs: Int = 8000, color: Color = Color.White) {
-    val context = LocalContext.current
-    val animationsOff = remember {
-        runCatching { Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f }.getOrDefault(false)
+/** Bông tuyết 6 cánh, mỗi cánh có 2 nhánh nhỏ chữ V. */
+private fun DrawScope.drawSnowflake(center: Offset, radius: Float, rotation: Float, color: Color, strokeScale: Float = 1f) {
+    val w = (radius * 0.16f).coerceAtLeast(1f) * strokeScale
+    for (i in 0 until 6) {
+        val a = rotation + i * (PI.toFloat() / 3f)
+        val dx = cos(a); val dy = sin(a)
+        val tip = Offset(center.x + dx * radius, center.y + dy * radius)
+        drawLine(color, center, tip, strokeWidth = w, cap = StrokeCap.Round)
+        val bx = center.x + dx * radius * 0.55f; val by = center.y + dy * radius * 0.55f
+        val br = radius * 0.32f
+        for (s in floatArrayOf(-0.75f, 0.75f)) {
+            drawLine(color, Offset(bx, by), Offset(bx + cos(a + s) * br, by + sin(a + s) * br), strokeWidth = w, cap = StrokeCap.Round)
+        }
     }
+}
+
+/** Tuyết rơi ~14 giây khi mở Home lần đầu trong lần chạy app; không nhận chạm; tắt khi máy bỏ hiệu ứng động.
+ *  Mỗi hạt có quầng xanh xám mờ để vẫn thấy trên nền sáng. Đặt trong Box(fillMaxSize). */
+@Composable
+fun SnowOverlay(modifier: Modifier = Modifier, durationMs: Int = 14000, color: Color = Color.White) {
+    val context = LocalContext.current
+    val animationsOff = remember { animationsOff(context) }
     var done by rememberSaveable { mutableStateOf(false) }
     if (done || animationsOff) return
     val flakes = remember {
         val rnd = Random(7)
-        List(55) { Flake(rnd.nextFloat(), rnd.nextFloat(), 1.5f + rnd.nextFloat() * 2.5f, 0.35f + rnd.nextFloat() * 0.45f, 8f + rnd.nextFloat() * 14f, rnd.nextFloat() * 6.28f) }
+        List(55) { Flake(rnd.nextFloat(), rnd.nextFloat() - 1f, 1.5f + rnd.nextFloat() * 2.5f, 0.45f + rnd.nextFloat() * 0.5f, 10f + rnd.nextFloat() * 18f, rnd.nextFloat() * 6.28f) }
     }
     val progress = remember { Animatable(0f) }
     LaunchedEffect(Unit) {
@@ -583,11 +609,53 @@ fun SnowOverlay(modifier: Modifier = Modifier, durationMs: Int = 8000, color: Co
     Canvas(modifier.fillMaxSize()) {
         val t = progress.value
         val seconds = t * durationMs / 1000f
-        val fade = if (t > 0.75f) (1f - t) / 0.25f else if (t < 0.06f) t / 0.06f else 1f
+        val fade = if (t > 0.8f) (1f - t) / 0.2f else if (t < 0.04f) t / 0.04f else 1f
         for (f in flakes) {
-            val y = ((f.y + seconds * f.speed / 4f) % 1f) * size.height
-            val x = f.x * size.width + sin(seconds * 1.3f + f.phase) * f.drift
-            drawCircle(color.copy(alpha = color.alpha * 0.85f * fade), radius = f.r * density * 0.8f, center = Offset(x, y))
+            // Bắt đầu từ trên mép màn rồi rơi xuống, quay vòng lại từ trên.
+            val y = (((f.y + seconds * f.speed / 5f) % 1f + 1f) % 1f) * size.height
+            val x = f.x * size.width + sin(seconds * 1.1f + f.phase) * f.drift * density / 2f
+            val c = Offset(x, y)
+            if (f.shaped) {
+                // Bông 6 cánh, xoay chậm khi rơi.
+                val r = (2.6f + f.r * 0.9f) * density
+                val rot = f.phase + seconds * 0.6f * (if (f.phase > 3.14f) 1f else -1f)
+                drawSnowflake(c, r, rot, SnowHalo.copy(alpha = 0.3f * fade), strokeScale = 2.2f)
+                drawSnowflake(c, r, rot, color.copy(alpha = color.alpha * 0.95f * fade))
+            } else {
+                val r = f.r * density * 0.7f
+                drawCircle(SnowHalo.copy(alpha = 0.3f * fade), radius = r * 1.5f, center = c)
+                drawCircle(color.copy(alpha = color.alpha * 0.95f * fade), radius = r, center = c)
+            }
+        }
+    }
+}
+
+private val SnowHalo = Color(0xFF8FA6BE)
+
+private fun animationsOff(context: Context): Boolean =
+    runCatching { Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f }.getOrDefault(false)
+
+/** Tuyết rơi nhẹ liên tục trong dải lời chào (nền tối nên hạt trắng luôn thấy rõ). */
+@Composable
+private fun StripSnow(modifier: Modifier) {
+    val context = LocalContext.current
+    if (remember { animationsOff(context) }) return
+    val flakes = remember {
+        val rnd = Random(11)
+        List(26) { Flake(rnd.nextFloat(), rnd.nextFloat(), 1.2f + rnd.nextFloat() * 1.8f, (1 + rnd.nextInt(2)).toFloat(), 6f + rnd.nextFloat() * 8f, rnd.nextFloat() * 6.28f) }
+    }
+    val t by rememberInfiniteTransition(label = "stripSnow").animateFloat(
+        initialValue = 0f, targetValue = 1f,
+        animationSpec = infiniteRepeatable(tween(9000, easing = LinearEasing)), label = "stripSnowT",
+    )
+    Canvas(modifier) {
+        for (f in flakes) {
+            // speed là số vòng nguyên trong một chu kỳ để vòng lặp liền mạch.
+            val y = ((f.y + t * f.speed) % 1f) * size.height
+            val x = f.x * size.width + sin(t * 6.2832f + f.phase) * f.drift * density / 2f
+            val c = Offset(x, y)
+            if (f.shaped) drawSnowflake(c, (2.4f + f.r) * density, f.phase + t * 6.2832f, Color.White.copy(alpha = 0.85f))
+            else drawCircle(Color.White.copy(alpha = 0.8f), radius = f.r * density, center = c)
         }
     }
 }

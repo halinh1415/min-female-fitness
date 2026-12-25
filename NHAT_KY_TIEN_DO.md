@@ -627,3 +627,8 @@
 - Theme Theme_Black_NoTitleBar_Fullscreen (full_screen_dialog nổi để lại dải trắng trên/dưới).
 - layout_dialog_discount.xml + drawable bg_discount_* không còn dùng (để lại, có thể xoá sau).
 - Build OK, test máy ảo: vé lễ có ảnh, đếm ngày 12d, nút ✕ đóng OK.
+
+## 2026-12-25 — Tuyết Noel rõ hơn
+- season/Season.kt: SnowOverlay 70 hạt to hơn, quầng xanh xám mờ để thấy trên nền sáng, rơi 14 giây; thêm StripSnow tuyết rơi liên tục trong dải lời chào. Build OK.
+- Theo ý anh: hạt tuyết trở lại cỡ nhỏ như cũ (55 hạt), giữ viền mờ, 14 giây và tuyết trong dải lời chào. Build OK.
+- Bông tuyết 6 cánh có nhánh (drawSnowflake), xoay chậm, xen hạt tròn nhỏ; cả tuyết toàn màn và trong dải lời chào. Build OK.
