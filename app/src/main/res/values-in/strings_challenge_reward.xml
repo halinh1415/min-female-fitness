@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Hari %1$d/%2$d tantanganmu 🎆</string>
+    <string name="crw_noti_msg">Hari ini: %1$s. Satu latihan singkat menjaga tantanganmu.</string>
+    <string name="crw_noti_msg_generic">Satu latihan singkat hari ini menjaga tantanganmu.</string>
+    <string name="crw_days">hari</string>
+    <string name="crw_cert_title">Tantangan selesai</string>
+    <string name="crw_days_workouts">%1$d hari · %1$d latihan</string>
+    <string name="crw_awarded">Diberikan pada %1$s</string>
+    <string name="crw_share_text">Aku baru menyelesaikan tantangan %1$d hari di %2$s! 💪</string>
+    <string name="crw_share">Bagikan sertifikat</string>
+    <string name="crw_view">Lihat sertifikat</string>
+    <string name="crw_close">Tutup</string>
+</resources>

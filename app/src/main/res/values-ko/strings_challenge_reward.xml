@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">챌린지 %1$d/%2$d일차 🎆</string>
+    <string name="crw_noti_msg">오늘: %1$s. 짧은 운동으로 챌린지를 이어가세요.</string>
+    <string name="crw_noti_msg_generic">오늘 짧은 운동으로 챌린지를 이어가세요.</string>
+    <string name="crw_days">일</string>
+    <string name="crw_cert_title">챌린지 완료</string>
+    <string name="crw_days_workouts">%1$d일 · 운동 %1$d회</string>
+    <string name="crw_awarded">%1$s 수여</string>
+    <string name="crw_share_text">%2$s에서 %1$d일 챌린지를 완료했어요! 💪</string>
+    <string name="crw_share">인증서 공유</string>
+    <string name="crw_view">인증서 보기</string>
+    <string name="crw_close">닫기</string>
+</resources>

@@ -198,6 +198,8 @@ fun RemoteOrLocalImage(
 
 private val SeasonGold = Color(0xFFF2D27A)
 private val SeasonInk = Color(0xFF2A1030)
+internal val SeasonGoldColor get() = SeasonGold
+internal val SeasonInkColor get() = SeasonInk
 
 /** Thẻ sale lễ ở Home (thay thẻ Flash Sale trong đợt): ảnh lễ, -50%, đếm ngược, "Xem ưu đãi". */
 @Composable
@@ -374,7 +376,8 @@ data class ChallengeState(
     val program: SeasonProgram?,
 )
 
-private val ChallengeGradient = Brush.linearGradient(listOf(Color(0xFF4A1F45), Color(0xFF2A1030)))
+internal val ChallengeColors = listOf(Color(0xFF4A1F45), Color(0xFF2A1030))
+private val ChallengeGradient = Brush.linearGradient(ChallengeColors)
 
 @Composable
 fun ChallengeCard(
@@ -416,7 +419,7 @@ fun ChallengeCard(
         }
         Spacer(Modifier.height(14.dp))
         when {
-            state.finished -> GoldButton(stringResource(R.string.challenge_close), onClose)
+            state.finished -> ChallengeFinishedActions(state, onClose)
             !state.joined -> GoldButton(stringResource(R.string.challenge_join), onJoin)
             state.todayDone -> Text(
                 "✓  " + stringResource(R.string.challenge_today_done),
@@ -486,7 +489,7 @@ private fun DayGrid(done: Int, total: Int, todayDone: Boolean) {
 }
 
 @Composable
-private fun GoldButton(text: String, onClick: () -> Unit) {
+internal fun GoldButton(text: String, onClick: () -> Unit) {
     Text(
         text, color = SeasonInk, fontSize = 15.sp, fontWeight = FontWeight.Bold,
         modifier = Modifier
@@ -632,7 +635,7 @@ fun SnowOverlay(modifier: Modifier = Modifier, durationMs: Int = 14000, color: C
 
 private val SnowHalo = Color(0xFF8FA6BE)
 
-private fun animationsOff(context: Context): Boolean =
+internal fun animationsOff(context: Context): Boolean =
     runCatching { Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f }.getOrDefault(false)
 
 /** Tuyết rơi nhẹ liên tục trong dải lời chào (nền tối nên hạt trắng luôn thấy rõ). */

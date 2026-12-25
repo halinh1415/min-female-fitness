@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Dia %1$d/%2$d do seu desafio 🎆</string>
+    <string name="crw_noti_msg">Hoje: %1$s. Um treino curto mantém seu desafio.</string>
+    <string name="crw_noti_msg_generic">Um treino curto hoje mantém seu desafio.</string>
+    <string name="crw_days">dias</string>
+    <string name="crw_cert_title">Desafio concluído</string>
+    <string name="crw_days_workouts">%1$d dias · %1$d treinos</string>
+    <string name="crw_awarded">Concedido em %1$s</string>
+    <string name="crw_share_text">Acabei de concluir o desafio de %1$d dias no %2$s! 💪</string>
+    <string name="crw_share">Compartilhar certificado</string>
+    <string name="crw_view">Ver certificado</string>
+    <string name="crw_close">Fechar</string>
+</resources>

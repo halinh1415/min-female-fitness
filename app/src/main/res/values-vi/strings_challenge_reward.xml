@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Ngày %1$d/%2$d của thử thách 🎆</string>
+    <string name="crw_noti_msg">Hôm nay: %1$s. Một buổi tập ngắn để giữ thử thách nhé.</string>
+    <string name="crw_noti_msg_generic">Một buổi tập ngắn hôm nay để giữ thử thách nhé.</string>
+    <string name="crw_days">ngày</string>
+    <string name="crw_cert_title">Hoàn thành thử thách</string>
+    <string name="crw_days_workouts">%1$d ngày · %1$d buổi tập</string>
+    <string name="crw_awarded">Trao ngày %1$s</string>
+    <string name="crw_share_text">Mình vừa hoàn thành thử thách %1$d ngày trên %2$s! 💪</string>
+    <string name="crw_share">Chia sẻ chứng nhận</string>
+    <string name="crw_view">Xem chứng nhận</string>
+    <string name="crw_close">Đóng</string>
+</resources>

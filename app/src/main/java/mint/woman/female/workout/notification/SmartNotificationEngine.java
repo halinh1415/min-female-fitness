@@ -12,6 +12,10 @@ public class SmartNotificationEngine {
         if (stats == null) return null;
         if (stats.isDidCompleteToday()) return null;
 
+        // Đang tham gia thử thách sự kiện: nhắc đúng ngày thử thách (vd 5/21) thay cho câu nhắc chung.
+        NotificationContent challenge = mint.woman.female.workout.season.ChallengeReward.reminder(context);
+        if (challenge != null) return challenge;
+
         if (shouldSendRecovery(stats)) {
             return new NotificationContent(
                     NotificationType.RECOVERY_DAY,

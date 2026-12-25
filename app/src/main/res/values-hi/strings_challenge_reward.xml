@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">आपके चैलेंज का दिन %1$d/%2$d 🎆</string>
+    <string name="crw_noti_msg">आज: %1$s. एक छोटा वर्कआउट आपका चैलेंज जारी रखेगा।</string>
+    <string name="crw_noti_msg_generic">आज एक छोटा वर्कआउट आपका चैलेंज जारी रखेगा।</string>
+    <string name="crw_days">दिन</string>
+    <string name="crw_cert_title">चैलेंज पूरा हुआ</string>
+    <string name="crw_days_workouts">%1$d दिन · %1$d वर्कआउट</string>
+    <string name="crw_awarded">%1$s को प्रदान किया गया</string>
+    <string name="crw_share_text">मैंने अभी %2$s में %1$d-दिन का चैलेंज पूरा किया! 💪</string>
+    <string name="crw_share">प्रमाणपत्र साझा करें</string>
+    <string name="crw_view">प्रमाणपत्र देखें</string>
+    <string name="crw_close">बंद करें</string>
+</resources>

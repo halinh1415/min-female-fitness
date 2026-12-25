@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">挑戰第 %1$d/%2$d 天 🎆</string>
+    <string name="crw_noti_msg">今天：%1$s。一次簡短訓練，讓挑戰繼續。</string>
+    <string name="crw_noti_msg_generic">今天來一次簡短訓練，讓挑戰繼續。</string>
+    <string name="crw_days">天</string>
+    <string name="crw_cert_title">挑戰完成</string>
+    <string name="crw_days_workouts">%1$d 天 · %1$d 次訓練</string>
+    <string name="crw_awarded">頒發於 %1$s</string>
+    <string name="crw_share_text">我剛在 %2$s 完成了 %1$d 天挑戰！💪</string>
+    <string name="crw_share">分享證書</string>
+    <string name="crw_view">查看證書</string>
+    <string name="crw_close">關閉</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Tava izaicinājuma %1$d./%2$d. diena 🎆</string>
+    <string name="crw_noti_msg">Šodien: %1$s. Īss treniņš uztur tavu izaicinājumu.</string>
+    <string name="crw_noti_msg_generic">Īss treniņš šodien uztur tavu izaicinājumu.</string>
+    <string name="crw_days">dienas</string>
+    <string name="crw_cert_title">Izaicinājums paveikts</string>
+    <string name="crw_days_workouts">%1$d dienas · %1$d treniņi</string>
+    <string name="crw_awarded">Piešķirts %1$s</string>
+    <string name="crw_share_text">Tikko pabeidzu %1$d dienu izaicinājumu lietotnē %2$s! 💪</string>
+    <string name="crw_share">Kopīgot sertifikātu</string>
+    <string name="crw_view">Skatīt sertifikātu</string>
+    <string name="crw_close">Aizvērt</string>
+</resources>

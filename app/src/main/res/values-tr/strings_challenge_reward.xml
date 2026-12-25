@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Meydan okumanın %1$d/%2$d. günü 🎆</string>
+    <string name="crw_noti_msg">Bugün: %1$s. Kısa bir antrenman meydan okumanı sürdürür.</string>
+    <string name="crw_noti_msg_generic">Bugün kısa bir antrenman meydan okumanı sürdürür.</string>
+    <string name="crw_days">gün</string>
+    <string name="crw_cert_title">Meydan okuma tamamlandı</string>
+    <string name="crw_days_workouts">%1$d gün · %1$d antrenman</string>
+    <string name="crw_awarded">%1$s tarihinde verildi</string>
+    <string name="crw_share_text">%2$s ile %1$d günlük meydan okumayı tamamladım! 💪</string>
+    <string name="crw_share">Sertifikayı paylaş</string>
+    <string name="crw_view">Sertifikayı gör</string>
+    <string name="crw_close">Kapat</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Dan %1$d/%2$d tvog izazova 🎆</string>
+    <string name="crw_noti_msg">Danas: %1$s. Kratki trening održava tvoj izazov.</string>
+    <string name="crw_noti_msg_generic">Kratki trening danas održava tvoj izazov.</string>
+    <string name="crw_days">dana</string>
+    <string name="crw_cert_title">Izazov završen</string>
+    <string name="crw_days_workouts">%1$d dana · %1$d treninga</string>
+    <string name="crw_awarded">Dodijeljeno %1$s</string>
+    <string name="crw_share_text">Upravo sam završio/la %1$d-dnevni izazov u %2$s! 💪</string>
+    <string name="crw_share">Podijeli potvrdu</string>
+    <string name="crw_view">Pogledaj potvrdu</string>
+    <string name="crw_close">Zatvori</string>
+</resources>

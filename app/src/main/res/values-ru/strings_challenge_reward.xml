@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">День %1$d/%2$d вашего челленджа 🎆</string>
+    <string name="crw_noti_msg">Сегодня: %1$s. Короткая тренировка сохранит челлендж.</string>
+    <string name="crw_noti_msg_generic">Короткая тренировка сегодня сохранит челлендж.</string>
+    <string name="crw_days">дней</string>
+    <string name="crw_cert_title">Челлендж пройден</string>
+    <string name="crw_days_workouts">%1$d дней · %1$d тренировок</string>
+    <string name="crw_awarded">Вручено %1$s</string>
+    <string name="crw_share_text">Я только что прошёл(ла) %1$d-дневный челлендж в %2$s! 💪</string>
+    <string name="crw_share">Поделиться сертификатом</string>
+    <string name="crw_view">Смотреть сертификат</string>
+    <string name="crw_close">Закрыть</string>
+</resources>

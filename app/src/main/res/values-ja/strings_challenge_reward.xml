@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">チャレンジ %1$d/%2$d 日目 🎆</string>
+    <string name="crw_noti_msg">今日のメニュー：%1$s。短いワークアウトでチャレンジを続けましょう。</string>
+    <string name="crw_noti_msg_generic">今日も短いワークアウトでチャレンジを続けましょう。</string>
+    <string name="crw_days">日</string>
+    <string name="crw_cert_title">チャレンジ達成</string>
+    <string name="crw_days_workouts">%1$d日 · %1$d回のワークアウト</string>
+    <string name="crw_awarded">%1$s 授与</string>
+    <string name="crw_share_text">%2$s で%1$d日間チャレンジを達成しました！💪</string>
+    <string name="crw_share">修了証をシェア</string>
+    <string name="crw_view">修了証を見る</string>
+    <string name="crw_close">閉じる</string>
+</resources>

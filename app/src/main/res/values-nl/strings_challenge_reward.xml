@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Dag %1$d/%2$d van je challenge 🎆</string>
+    <string name="crw_noti_msg">Vandaag: %1$s. Eén korte training houdt je challenge gaande.</string>
+    <string name="crw_noti_msg_generic">Eén korte training vandaag houdt je challenge gaande.</string>
+    <string name="crw_days">dagen</string>
+    <string name="crw_cert_title">Challenge voltooid</string>
+    <string name="crw_days_workouts">%1$d dagen · %1$d trainingen</string>
+    <string name="crw_awarded">Uitgereikt op %1$s</string>
+    <string name="crw_share_text">Ik heb net de %1$d-dagen-challenge in %2$s voltooid! 💪</string>
+    <string name="crw_share">Certificaat delen</string>
+    <string name="crw_view">Certificaat bekijken</string>
+    <string name="crw_close">Sluiten</string>
+</resources>

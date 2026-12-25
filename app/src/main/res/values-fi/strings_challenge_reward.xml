@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Haasteesi päivä %1$d/%2$d 🎆</string>
+    <string name="crw_noti_msg">Tänään: %1$s. Lyhyt treeni pitää haasteen käynnissä.</string>
+    <string name="crw_noti_msg_generic">Lyhyt treeni tänään pitää haasteen käynnissä.</string>
+    <string name="crw_days">päivää</string>
+    <string name="crw_cert_title">Haaste suoritettu</string>
+    <string name="crw_days_workouts">%1$d päivää · %1$d treeniä</string>
+    <string name="crw_awarded">Myönnetty %1$s</string>
+    <string name="crw_share_text">Suoritin juuri %1$d päivän haasteen sovelluksessa %2$s! 💪</string>
+    <string name="crw_share">Jaa todistus</string>
+    <string name="crw_view">Näytä todistus</string>
+    <string name="crw_close">Sulje</string>
+</resources>

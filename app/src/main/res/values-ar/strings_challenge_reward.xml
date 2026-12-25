@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">اليوم %1$d/%2$d من التحدي 🎆</string>
+    <string name="crw_noti_msg">اليوم: %1$s. تمرين قصير يحافظ على تحديك.</string>
+    <string name="crw_noti_msg_generic">تمرين قصير اليوم يحافظ على تحديك.</string>
+    <string name="crw_days">يوم</string>
+    <string name="crw_cert_title">اكتمل التحدي</string>
+    <string name="crw_days_workouts">%1$d يومًا · %1$d تمرينًا</string>
+    <string name="crw_awarded">مُنحت في %1$s</string>
+    <string name="crw_share_text">أنهيت للتو تحدي %1$d يومًا في %2$s! 💪</string>
+    <string name="crw_share">مشاركة الشهادة</string>
+    <string name="crw_view">عرض الشهادة</string>
+    <string name="crw_close">إغلاق</string>
+</resources>

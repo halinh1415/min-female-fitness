@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">روز %1$d/%2$d چالش تو 🎆</string>
+    <string name="crw_noti_msg">امروز: %1$s. یک تمرین کوتاه چالشت را ادامه می‌دهد.</string>
+    <string name="crw_noti_msg_generic">یک تمرین کوتاه امروز چالشت را ادامه می‌دهد.</string>
+    <string name="crw_days">روز</string>
+    <string name="crw_cert_title">چالش تمام شد</string>
+    <string name="crw_days_workouts">%1$d روز · %1$d تمرین</string>
+    <string name="crw_awarded">اعطا شده در %1$s</string>
+    <string name="crw_share_text">همین الان چالش %1$d روزه را در %2$s تمام کردم! 💪</string>
+    <string name="crw_share">اشتراک‌گذاری گواهی</string>
+    <string name="crw_view">دیدن گواهی</string>
+    <string name="crw_close">بستن</string>
+</resources>

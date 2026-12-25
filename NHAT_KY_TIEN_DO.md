@@ -632,3 +632,9 @@
 - season/Season.kt: SnowOverlay 70 hạt to hơn, quầng xanh xám mờ để thấy trên nền sáng, rơi 14 giây; thêm StripSnow tuyết rơi liên tục trong dải lời chào. Build OK.
 - Theo ý anh: hạt tuyết trở lại cỡ nhỏ như cũ (55 hạt), giữ viền mờ, 14 giây và tuyết trong dải lời chào. Build OK.
 - Bông tuyết 6 cánh có nhánh (drawSnowflake), xoay chậm, xen hạt tròn nhỏ; cả tuyết toàn màn và trong dải lời chào. Build OK.
+
+## 2026-12-25 — Nhắc thử thách + phần thưởng hoàn thành
+- season/ChallengeReward.kt (mới): ChallengeReward.reminder() gắn vào SmartNotificationEngine (NotificationType.CHALLENGE_DAY): đang tham gia, chưa tập hôm nay → "Ngày X/21 · bài hôm nay"; vẫn theo giờ nhắc, tối đa 1/ngày.
+- Hoàn thành: màn chúc mừng pháo hoa + chứng nhận 1080×1350 (Canvas), nút chia sẻ (FileProvider + ClipData), tự mở 1 lần (CHALLENGE_CELEBRATED_<id>), mở lại bằng "Xem chứng nhận" trên thẻ.
+- strings_challenge_reward.xml mọi ngôn ngữ. Sự kiện Firebase: challenge_celebrate, challenge_share.
+- Build OK, test máy ảo: thông báo "Day 1/21", màn chúc mừng, chia sẻ ảnh.

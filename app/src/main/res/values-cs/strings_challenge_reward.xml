@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Den %1$d/%2$d tvé výzvy 🎆</string>
+    <string name="crw_noti_msg">Dnes: %1$s. Krátký trénink udrží tvou výzvu.</string>
+    <string name="crw_noti_msg_generic">Krátký trénink dnes udrží tvou výzvu.</string>
+    <string name="crw_days">dní</string>
+    <string name="crw_cert_title">Výzva splněna</string>
+    <string name="crw_days_workouts">%1$d dní · %1$d tréninků</string>
+    <string name="crw_awarded">Uděleno %1$s</string>
+    <string name="crw_share_text">Právě jsem dokončil(a) %1$d denní výzvu v %2$s! 💪</string>
+    <string name="crw_share">Sdílet certifikát</string>
+    <string name="crw_view">Zobrazit certifikát</string>
+    <string name="crw_close">Zavřít</string>
+</resources>

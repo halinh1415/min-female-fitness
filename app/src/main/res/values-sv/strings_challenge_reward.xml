@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">Dag %1$d/%2$d av din utmaning 🎆</string>
+    <string name="crw_noti_msg">Idag: %1$s. Ett kort pass håller utmaningen igång.</string>
+    <string name="crw_noti_msg_generic">Ett kort pass idag håller utmaningen igång.</string>
+    <string name="crw_days">dagar</string>
+    <string name="crw_cert_title">Utmaningen klar</string>
+    <string name="crw_days_workouts">%1$d dagar · %1$d pass</string>
+    <string name="crw_awarded">Tilldelat %1$s</string>
+    <string name="crw_share_text">Jag har precis klarat %1$d-dagarsutmaningen i %2$s! 💪</string>
+    <string name="crw_share">Dela certifikat</string>
+    <string name="crw_view">Visa certifikat</string>
+    <string name="crw_close">Stäng</string>
+</resources>

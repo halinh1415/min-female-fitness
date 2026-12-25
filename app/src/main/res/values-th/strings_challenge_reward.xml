@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crw_noti_title">วันที่ %1$d/%2$d ของชาเลนจ์ 🎆</string>
+    <string name="crw_noti_msg">วันนี้: %1$s ออกกำลังกายสั้นๆ เพื่อรักษาชาเลนจ์</string>
+    <string name="crw_noti_msg_generic">ออกกำลังกายสั้นๆ วันนี้เพื่อรักษาชาเลนจ์</string>
+    <string name="crw_days">วัน</string>
+    <string name="crw_cert_title">ชาเลนจ์สำเร็จ</string>
+    <string name="crw_days_workouts">%1$d วัน · %1$d ครั้ง</string>
+    <string name="crw_awarded">มอบให้เมื่อ %1$s</string>
+    <string name="crw_share_text">ฉันเพิ่งทำชาเลนจ์ %1$d วันใน %2$s สำเร็จ! 💪</string>
+    <string name="crw_share">แชร์ใบประกาศ</string>
+    <string name="crw_view">ดูใบประกาศ</string>
+    <string name="crw_close">ปิด</string>
+</resources>
