@@ -638,3 +638,6 @@
 - Hoàn thành: màn chúc mừng pháo hoa + chứng nhận 1080×1350 (Canvas), nút chia sẻ (FileProvider + ClipData), tự mở 1 lần (CHALLENGE_CELEBRATED_<id>), mở lại bằng "Xem chứng nhận" trên thẻ.
 - strings_challenge_reward.xml mọi ngôn ngữ. Sự kiện Firebase: challenge_celebrate, challenge_share.
 - Build OK, test máy ảo: thông báo "Day 1/21", màn chúc mừng, chia sẻ ảnh.
+
+## 2026-12-31 — Không hiện quảng cáo sau khi mua Pro
+- User Qigong phàn nàn đã mua vẫn thấy quảng cáo: quảng cáo tải sẵn trước lúc mua vẫn hiện. Sửa chung cho mọi app: lớp quảng cáo trong admodule có adsOff()/blocked() chặn mọi load/show (bỏ quảng cáo xen kẽ đã tải), AppOpenManager.show*IfAvailable kiểm tra adsBlocked(), các chỗ tự gọi interstitial.show() thêm kiểm tra adsOff(). Build debug OK.
