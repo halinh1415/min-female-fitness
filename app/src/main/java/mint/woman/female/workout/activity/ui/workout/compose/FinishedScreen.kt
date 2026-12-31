@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.workout.compose
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -116,7 +117,7 @@ private val FeelLabels = listOf(R.string.fin_feel_1, R.string.fin_feel_2, R.stri
 @Composable
 fun FinishedScreen(state: FinishedState, actions: FinishedActions, banner: @Composable () -> Unit) {
     Column(Modifier.fillMaxSize().background(MinColor.Background)) {
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).wideColumn()) {
             Hero(state, actions.onClose)
             Column(
                 verticalArrangement = Arrangement.spacedBy(12.dp),

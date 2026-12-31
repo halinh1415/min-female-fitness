@@ -3,4 +3,6 @@
     <dimen name="app_bar_height">180dp</dimen>
     <dimen name="app_bar_premium">230dp</dimen>
     <dimen name="height_native_ads">320dp</dimen>
+    <!-- Màn rộng (gập mở / tablet): nội dung cuộn dọc gom vào cột giữa tối đa ngần này -->
+    <dimen name="wide_content_max">720dp</dimen>
 </resources>

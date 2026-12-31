@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.weekgoal
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
@@ -175,7 +176,7 @@ private fun SetGoalScreen(
         Column(
             Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState())
+                .verticalScroll(rememberScrollState()).wideColumn()
                 .padding(horizontal = 16.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {

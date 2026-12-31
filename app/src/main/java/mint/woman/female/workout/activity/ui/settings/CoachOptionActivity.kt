@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.settings
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -436,7 +437,7 @@ private fun CoachScreen(
         Column(
             Modifier
                 .fillMaxSize()
-                .verticalScroll(rememberScrollState())
+                .verticalScroll(rememberScrollState()).wideColumn()
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {

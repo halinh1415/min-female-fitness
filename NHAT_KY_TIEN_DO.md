@@ -2,6 +2,10 @@
 
 > Mới nhất ở trên.
 
+## 31/12/2026 – Giao diện màn gập mở / tablet (yêu cầu Telegram)
+- Giống Tai Chi Qigong 1.2.2: res/values-sw480dp…sw1080dp/sdp_cap.xml (sdp tối đa 1,5x), utils/WideScreenHelper (Application gọi register: vùng cuộn dọc XML gom cột giữa @dimen/wide_content_max 720dp, bỏ qua màn tập/video/nghỉ/splash theo tên), ui/wide/WideLayout.kt + .wideColumn() sau verticalScroll của các màn Compose chính.
+- Build debug OK; máy ảo giả lập màn gập (wm size 2076x2152, density 390) chỉ kiểm màn đầu.
+
 ## 2026-11-30 — 1.1.40: native_language mặc định true (như Home Workout)
 - `remote_config_defaults.xml`: native_language false → true. Sửa chú thích tương ứng trong `SplashActivity`.
 - Bật/tắt vẫn qua Firebase Remote Config. Test S8+ (xoá dữ liệu): vẫn vào thẳng onboarding, vì trên Firebase của Min đang đặt false, giá trị Firebase đè giá trị mặc định. Cần đổi trên console. Chờ chủ app chọn tự đổi hay để Claude đổi.

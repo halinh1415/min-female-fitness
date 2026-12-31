@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.explore
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import android.widget.ImageView
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -91,7 +92,7 @@ fun DiscoverScreen(sections: List<DiscoverSection>, isPremium: Boolean, actions:
         Modifier
             .fillMaxSize()
             .background(MinColor.Background)
-            .verticalScroll(rememberScrollState())
+            .verticalScroll(rememberScrollState()).wideColumn()
             .padding(bottom = 28.dp)
     ) {
         SearchHeader(actions)

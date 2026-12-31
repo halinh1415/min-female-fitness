@@ -1,5 +1,7 @@
 package mint.woman.female.workout;
 
+import mint.woman.female.workout.utils.WideScreenHelper;
+
 import android.app.Application;
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -108,6 +110,7 @@ public class FitnessApplication extends Application implements Configuration.Pro
     @Override
     public void onCreate() {
         super.onCreate();
+        WideScreenHelper.register(this); // màn gập mở / tablet: nội dung cột giữa
         sInstance = this;
         // targetSdk 36: edge-to-edge can no longer be opted out -> restore legacy insets handling
         EdgeToEdgeHelper.register(this);

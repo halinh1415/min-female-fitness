@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.premium
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.scaleIn
@@ -93,7 +94,7 @@ fun PaywallScreenB(
 
     Box(Modifier.fillMaxSize().background(colors.background)) {
         Column(Modifier.fillMaxSize()) {
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
+            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).wideColumn()) {
                 Hero()
                 Column(
                     verticalArrangement = Arrangement.spacedBy(12.dp),

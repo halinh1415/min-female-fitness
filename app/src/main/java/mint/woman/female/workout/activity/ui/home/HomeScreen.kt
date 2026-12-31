@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.home
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import android.widget.ImageView
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateFloatAsState
@@ -165,7 +166,7 @@ fun HomeScreen(state: HomeUiState, actions: HomeActions) {
         Modifier
             .fillMaxSize()
             .background(MinColor.Background)
-            .verticalScroll(rememberScrollState())
+            .verticalScroll(rememberScrollState()).wideColumn()
             .padding(bottom = 28.dp)
     ) {
         HeroAndCoach(state, actions)

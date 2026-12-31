@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.report
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import android.widget.ImageView
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -151,7 +152,7 @@ fun ReportScreen(state: ReportUiState, actions: ReportActions) {
         Modifier
             .fillMaxSize()
             .background(MinColor.Background)
-            .verticalScroll(rememberScrollState())
+            .verticalScroll(rememberScrollState()).wideColumn()
             .padding(start = 16.dp, end = 16.dp, top = 0.dp, bottom = 28.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {

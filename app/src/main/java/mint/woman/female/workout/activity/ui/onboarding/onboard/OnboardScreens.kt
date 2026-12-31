@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.onboarding.onboard
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
@@ -133,7 +134,7 @@ private fun WelcomeScreen(step: OnboardStep, onNext: () -> Unit, onSignIn: (() -
             Column(
                 modifier = Modifier
                     .weight(1f)
-                    .verticalScroll(rememberScrollState()),
+                    .verticalScroll(rememberScrollState()).wideColumn(),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 ObArt(
@@ -199,7 +200,7 @@ private fun CoachScreen(step: OnboardStep, onNext: () -> Unit) {
             Column(
                 modifier = Modifier
                     .weight(1f)
-                    .verticalScroll(rememberScrollState())
+                    .verticalScroll(rememberScrollState()).wideColumn()
             ) {
                 Spacer(Modifier.height(32.dp))
                 ObTitle(step.title, fontSize = 34, textAlign = TextAlign.Start)
@@ -298,7 +299,7 @@ private fun ChoiceFeedbackScreen(step: OnboardStep, state: OnboardState, onNext:
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState()).wideColumn(),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
             step.options.forEach { option ->
@@ -366,7 +367,7 @@ private fun InfoScreen(step: OnboardStep, onNext: () -> Unit) {
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState()).wideColumn(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Spacer(Modifier.height(16.dp))
@@ -417,7 +418,7 @@ private fun PotentialScreen(step: OnboardStep, state: OnboardState, onNext: () -
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState()).wideColumn(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Spacer(Modifier.height(20.dp))
@@ -828,7 +829,7 @@ private fun DesiredBodyScreen(step: OnboardStep, state: OnboardState, onNext: ()
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState())
+                .verticalScroll(rememberScrollState()).wideColumn()
         ) {
             Spacer(Modifier.height(20.dp))
             ObTitle(step.title, step.titleAccent)
@@ -957,7 +958,7 @@ private fun WeightScreen(step: OnboardStep, state: OnboardState, onNext: () -> U
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState()).wideColumn(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Spacer(Modifier.height(20.dp))
@@ -1039,7 +1040,7 @@ private fun TargetWeightScreen(step: OnboardStep, state: OnboardState, onNext: (
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState()).wideColumn(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Spacer(Modifier.height(20.dp))
@@ -1392,7 +1393,7 @@ private fun PredictionChartScreen(step: OnboardStep, state: OnboardState, onNext
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState()).wideColumn(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Spacer(Modifier.height(20.dp))
@@ -1489,7 +1490,7 @@ private fun SliderScreen(step: OnboardStep, state: OnboardState, onNext: () -> U
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState()),
+                .verticalScroll(rememberScrollState()).wideColumn(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Spacer(Modifier.height(20.dp))
@@ -1794,7 +1795,7 @@ private fun PlanResultScreen(step: OnboardStep, state: OnboardState, onNext: () 
         Column(
             modifier = Modifier
                 .weight(1f)
-                .verticalScroll(rememberScrollState())
+                .verticalScroll(rememberScrollState()).wideColumn()
                 .padding(horizontal = ScreenPadding),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {

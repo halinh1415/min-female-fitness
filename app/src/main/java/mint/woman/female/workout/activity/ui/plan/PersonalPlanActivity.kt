@@ -1,5 +1,6 @@
 package mint.woman.female.workout.activity.ui.plan
 
+import mint.woman.female.workout.ui.wide.wideColumn
 import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
@@ -185,7 +186,7 @@ fun PlanSettingsScreen(
             Column(
                 Modifier
                     .weight(1f)
-                    .verticalScroll(rememberScrollState())
+                    .verticalScroll(rememberScrollState()).wideColumn()
                     .padding(bottom = 12.dp)
             ) {
                 Section(stringResource(R.string.pp_goal)) {
