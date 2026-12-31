@@ -265,6 +265,7 @@ public class AppOpenManager implements Application.ActivityLifecycleCallbacks, L
     }
 
     public void showAdIfAvailable() {
+        if (adsBlocked()) return; // Pro / gỡ quảng cáo: không hiện quảng cáo đã tải sẵn trước lúc mua
         if (currentActivity == null) {
             Log.d(LOG_TAG, "Can not show ad without an Activity.");
             return;
@@ -342,6 +343,7 @@ public class AppOpenManager implements Application.ActivityLifecycleCallbacks, L
     }
 
     public void showAdResumeIfAvailable() {
+        if (adsBlocked()) return; // Pro / gỡ quảng cáo: không hiện quảng cáo đã tải sẵn trước lúc mua
         if (!isShowingAd && isAdAvailable()) {
             Log.d(LOG_TAG, "Will show ad.");
 

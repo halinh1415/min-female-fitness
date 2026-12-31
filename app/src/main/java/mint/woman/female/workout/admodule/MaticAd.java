@@ -1,6 +1,9 @@
 package mint.woman.female.workout.admodule;
 
+import mint.woman.female.workout.utils.MyPreference;
+
 import android.app.Activity;
+import android.content.Context;
 import android.os.Handler;
 import android.util.Log;
 import android.view.View;
@@ -26,6 +29,32 @@ import java.util.concurrent.atomic.AtomicInteger;
 import mint.woman.female.workout.custom.progress.KProgressHUD;
 
 public class MaticAd {
+
+    /**
+     * Chốt chặn chung: user Pro / đã gỡ quảng cáo thì không tải, không hiện quảng cáo nào ở đây,
+     * kể cả quảng cáo đã tải sẵn trước lúc mua (vd tải ở Splash rồi hiện khi đóng Paywall).
+     */
+    public static boolean adsOff(Context context) {
+        if (context == null) return false;
+        return !new MyPreference(context.getApplicationContext()).isShowAds();
+    }
+
+    /** Bỏ mọi quảng cáo xen kẽ đã tải. */
+    public void clearLoadedAds() {
+        mInterHigh = null;
+        mInterMedium = null;
+        mInterNormal = null;
+    }
+
+    private boolean blocked(Activity activity, MaticAdCallBack callBack, boolean isLoad) {
+        if (!adsOff(activity)) return false;
+        clearLoadedAds();
+        if (callBack != null) {
+            if (isLoad) callBack.onAdFailedToLoad(null);
+            else callBack.onNextAction();
+        }
+        return true;
+    }
     private static final String TAG = "MaticAd";
     private static volatile MaticAd instance;
 
@@ -52,6 +81,7 @@ public class MaticAd {
     }
 
     public void loadNativeAd(Activity activity, String idNativeAd, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, true)) return;
 
         AdLoader adLoader = new AdLoader.Builder(activity, idNativeAd)
                 .forNativeAd(nativeAd -> {
@@ -78,6 +108,7 @@ public class MaticAd {
 
     //int currentLevel = -1;
     public void loadNativeAd3Sametime(Activity activity, String idHigh, String idMedium, String idNativeAd, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, true)) return;
         AtomicInteger currentLevel = new AtomicInteger(-1);
         int error = 0;
 
@@ -152,6 +183,7 @@ public class MaticAd {
 
     }
     public void loadNativeAd3Alternative(Activity activity, String idHigh, String idMedium, String idNativeAd, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, true)) return;
         int error = 0;
 
 
@@ -212,6 +244,7 @@ public class MaticAd {
     }
 
     public void loadInterstitialAd(Activity activity, String idInterstitialAd, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, true)) return;
         AdRequest adRequest = new AdRequest.Builder().build();
         InterstitialAd.load(activity, idInterstitialAd, adRequest,
                 new InterstitialAdLoadCallback() {
@@ -234,6 +267,7 @@ public class MaticAd {
     }
 
     public void loadInterstitialAd3SameTime(Activity activity, String idInterHigh, String idInterMedium, String idInterNormal, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, true)) return;
         this.idInterHigh = idInterHigh;
         this.idInterMedium = idInterMedium;
         this.idInterNormal = idInterNormal;
@@ -295,6 +329,7 @@ public class MaticAd {
     }
 
     public void loadInterstitialAd3Alternative(Activity activity, String idInterHigh, String idInterMedium, String idInterNormal, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, true)) return;
         this.idInterHigh = idInterHigh;
         this.idInterMedium = idInterMedium;
         this.idInterNormal = idInterNormal;
@@ -386,6 +421,7 @@ public class MaticAd {
     }
 
     public void showInterstitialAd(Activity activity, InterstitialAd interstitialAd, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, false)) return;
         if (interstitialAd != null) {
             showDialog(activity);
             interstitialAd.setFullScreenContentCallback(new FullScreenContentCallback() {
@@ -411,6 +447,7 @@ public class MaticAd {
     }
 
     public void showPriorityInterstitialAd(Activity activity, MaticAdCallBack maticAdCallBack) {
+        if (blocked(activity, maticAdCallBack, false)) return;
         if (isAvailableInter()) {
             FullScreenContentCallback fullScreenContentCallback = new FullScreenContentCallback() {
                 @Override
@@ -458,6 +495,7 @@ public class MaticAd {
     }
 
     public void showPriorityInterstitialAd(Activity activity, MaticAdCallBack maticAdCallBack, boolean isReload) {
+        if (blocked(activity, maticAdCallBack, false)) return;
         if (isAvailableInter()) {
             FullScreenContentCallback fullScreenContentCallback = new FullScreenContentCallback() {
                 @Override
